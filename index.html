@@ -28,7 +28,7 @@ nav{background:#fff;display:flex;justify-content:center;border-top:1px solid var
 <div id="app"><main id="m" tabindex="-1"></main><nav id="nav"></nav></div>
 <style>
 .langs{display:flex;gap:4px;justify-content:center;flex-wrap:wrap}.langs button{padding:6px 12px;border-radius:10px;font-weight:600;font-size:14px}.langs button[aria-pressed=true]{background:var(--deep);color:#fff}
-.pick{padding-block:16px 34px;text-align:center}.pick h1{margin-top:14px}.pick>p{margin-top:8px}.wh{text-align:left;margin-top:28px}.pick .ghost{margin-top:18px;color:#fff;text-shadow:0 1px 3px #0f3329}
+.pick{padding-block:16px 34px;text-align:center}.pick h1{margin-top:14px}.pick>p{margin-top:8px}.wh{text-align:left;margin-top:28px}.pick .ghost{margin-top:18px;color:#fff;text-shadow:0 1px 3px #0f3329}.pick .wh{width:fit-content;background:#fffffff0;border-radius:12px;padding:7px 14px}.scene.soft::after{content:'';position:absolute;inset:0;background:linear-gradient(#ffffffd9,#ffffffb0 32%,#ffffff40 60%,#fff0)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(136px,1fr));gap:10px;margin-top:18px}.kind{background:#ffffffeb;border-radius:18px;padding:12px 10px 13px}.kind:hover{background:#fff}.kind b,.small b{font-weight:600;display:block;font-size:15px;line-height:1.2;margin-top:4px}
 .come{background:#fff;padding-block:34px 40px}.later{margin-top:30px}.lh{display:flex;justify-content:space-between;align-items:baseline;gap:12px}.lh span{font-weight:600;font-size:15px}.later .lh{border-bottom:1px solid var(--line);padding-bottom:8px}.later .lh span{color:var(--soft)}.small{grid-template-columns:repeat(auto-fill,minmax(98px,1fr));text-align:center;margin-top:12px}.small .pet{opacity:.86}
 .home{min-height:100%;display:flex;flex-direction:column;padding-block:12px 16px;gap:8px}.top{display:flex;gap:8px;align-items:center}.slot{width:58px;height:58px;border-radius:50%;background:#ffffffa6;padding:7px;overflow:hidden}.slot[aria-pressed=true]{background:#fff;box-shadow:0 0 0 2px var(--gold)}.slot.add{font:500 28px/1 Figtree,sans-serif;color:var(--deep)}.help{flex:none;margin-left:auto;width:44px;height:44px;border-radius:50%;background:#fff;color:var(--deep);font:600 24px/1 Newsreader,Georgia,serif}.pick{position:relative}.pick .help{position:absolute;right:16px;top:14px}.pick .gear{display:block}.hl{display:grid;gap:16px;text-align:left;width:100%}.hl section{display:grid;grid-template-columns:84px 1fr;gap:14px;align-items:center;border-top:1px solid var(--line);padding-top:14px}.hl .hx{grid-template-columns:1fr}.hl h3{margin-bottom:3px}.hl p{font-size:15.5px;line-height:1.45}.hp{background:var(--mist);border-radius:16px;padding:8px;align-self:start}.hp.nt{background:#26355a}.hp .pet *{animation:none}
@@ -44,8 +44,8 @@ nav{background:#fff;display:flex;justify-content:center;border-top:1px solid var
 .sheet{position:fixed;inset:0;background:#0b1f19bf;z-index:9;display:grid;place-items:center;padding:16px;overflow:auto}.sheet>div{background:#fff;border-radius:24px;padding:26px 20px 20px;width:min(100%,430px);text-align:center;display:grid;gap:13px;justify-items:center}.sheet h1{font-size:32px;overflow-wrap:anywhere}.sheet>div>.pet{width:min(58vw,32vh,250px)}.sheet.bad>div{background:var(--warn)}.sheet.gone>div{background:#e3e8ec}
 blockquote{margin:0;background:#fff;border-radius:4px;padding:18px;text-align:left;font:500 18px/1.5 Newsreader,Georgia,serif;width:100%}cite{display:block;margin-top:8px;font-style:italic}
 .new{background:var(--mist);border-radius:14px;padding:12px;width:100%}.new div{display:flex;margin-top:4px}.new .pet{flex:1}.err{color:#a4372b;font-weight:600}
-.zh{background:#fff;padding-block:22px 18px}.zh p{margin-top:5px}.band{position:relative;padding:22px 0 26px;overflow:hidden}.band .hill{position:absolute;inset:auto 0 0;width:100%;height:58%}.band .wide{position:relative}.band.dark h2,.band.dark .lh span{color:#fff}
-.pen{display:grid;grid-template-columns:repeat(auto-fill,minmax(102px,1fr));gap:8px 4px;align-items:end;margin-top:10px}.pen span{display:block;width:fit-content;max-width:100%;margin:1px auto 0;background:#fff;border-radius:8px;padding:2px 6px;font-weight:600;font-size:12.5px;line-height:1.4;text-align:center}.pen .miss .pet{filter:saturate(.25);opacity:.62}.pen .miss span{background:#ffffffb8;color:#33483f}
+.zh{background:#fff;padding-block:22px 18px}.zh p{margin-top:5px}.band{position:relative;padding:22px 0 26px;overflow:hidden}.band .hill{position:absolute;inset:0;width:100%;height:100%}.band .wide{position:relative}.band.dark h2,.band.dark .lh span{color:#fff}
+.pen{display:grid;grid-template-columns:repeat(auto-fill,minmax(102px,1fr));gap:8px 4px;align-items:end;margin-top:10px}.pen span{display:block;width:fit-content;max-width:100%;margin:1px auto 0;background:#fff;border-radius:8px;padding:2px 6px;font-weight:600;font-size:12.5px;line-height:1.4;text-align:center}.pen .miss .pet{filter:saturate(.3);opacity:.82}.pen .miss span{background:#ffffffb8;color:#33483f}
 .pen span small{display:block;font-weight:500;font-size:11.5px;color:var(--soft)}
 .diary{min-height:100%;background:#fff}.diary .col{padding-block:22px 34px}.diary h2{margin-bottom:12px}.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin:16px 0 28px}.week div{background:var(--mist);border-radius:12px;min-height:180px;padding:5px 2px 8px;display:flex;flex-direction:column;justify-content:flex-end;text-align:center;font-size:13px;font-weight:600}.week div.now{box-shadow:inset 0 0 0 2px var(--gold)}
 .row{display:flex;gap:12px;align-items:center;padding:9px 0;border-top:1px solid var(--line)}.row .pet{width:62px;flex:none}.row small{color:var(--soft);font-size:14px;display:block}
@@ -57,7 +57,14 @@ input[type=number],input[type=text]{font:600 24px Newsreader,Georgia,serif;width
 .new.aw{display:grid;grid-template-columns:52px 1fr;gap:4px 12px;align-items:center;text-align:left}.new.aw .mini{grid-column:2;justify-self:start;background:#fff}.wi{width:100%;height:100%}.new .wi{height:44px}.nm h2{flex:1}
 .aws{padding-block:22px 34px}.aws>p{margin-top:6px}.agrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:10px;margin:18px 0 8px}.aw{background:var(--mist);border-radius:18px;padding:14px 12px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:3px}.aw .wi{height:64px;margin-bottom:6px}.agrid .aw b{font-size:16px;line-height:1.2}.aw span{font-size:14px;line-height:1.35;font-weight:500}.aw small{margin-top:auto;padding-top:8px;width:100%;font-size:13px;font-weight:600;color:var(--soft)}.aw small i{display:block;height:5px;border-radius:3px;background:#d3ded8;overflow:hidden;margin-bottom:4px}.aw u{display:block;height:100%;background:var(--gold)}.new.aw .wi{height:44px;margin:0;grid-row:1/3;align-self:center}.new.aw{padding:12px}.aw.no{background:none;box-shadow:inset 0 0 0 1px var(--line)}.aw.no .wi{filter:grayscale(1);opacity:.38}
 .dg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;width:100%}.dg button{border:1px solid var(--line);border-radius:14px;padding:8px 4px;font-size:13px;line-height:1.2;font-weight:600;overflow-wrap:break-word;hyphens:auto}.dg .wi{height:42px;margin-bottom:4px}.dg button[aria-pressed=true]{background:var(--mist);box-shadow:inset 0 0 0 2px var(--deep)}
-.age{min-height:100%;display:grid;align-items:center;padding-block:20px}.age .card{text-align:center;padding:26px 20px;display:grid;gap:12px}.age .go{margin:0}.brk{display:flex;gap:12px;align-items:center;background:#fff;border-radius:14px;padding:10px 12px 10px 16px;font-size:14.5px;line-height:1.35;box-shadow:inset 0 0 0 2px var(--gold)}.brk span{flex:1}.brk b{display:block;font-size:16px;font-variant-numeric:tabular-nums}.par .bk{display:block}.par .bk .acts{justify-content:flex-start;margin-top:10px}.par small.err{color:#a4372b}.par small.err:empty{display:none}.tp{background:var(--mist);border-radius:18px;height:230px;display:flex;align-items:flex-end;justify-content:center;padding:14px;overflow:hidden}.tp.nt{background:linear-gradient(#101a30,#3b4a6e)}.tp .pet{flex:0 1 50%;max-height:100%}.tp.n1 .pet{flex-basis:62%}.tp .pet+.pet{margin-left:-7%}.pg{display:flex;gap:7px;justify-content:center;padding:4px}.pg i{width:8px;height:8px;border-radius:4px;background:#c9d6cf}.pg i.on{width:22px;background:var(--gold)}.tb{display:flex;justify-content:space-between}.trio{display:flex;justify-content:center}.trio .pet{width:30%}
+.age{min-height:100%;display:grid;align-items:center;padding-block:20px}.age .card{text-align:center;padding:26px 20px;display:grid;gap:12px}.age .go{margin:0}.brk{display:flex;gap:12px;align-items:center;background:#fff;border-radius:14px;padding:10px 12px 10px 16px;font-size:14.5px;line-height:1.35;box-shadow:inset 0 0 0 2px var(--gold)}.brk span{flex:1}.brk b{display:block;font-size:16px;font-variant-numeric:tabular-nums}.par .bk{display:block}.par .bk .acts{justify-content:flex-start;margin-top:10px}.par small.err{color:#a4372b}.par small.err:empty{display:none}.pz{position:relative;display:grid;justify-items:center;width:100%}.pp{touch-action:none;cursor:pointer}.stage .pp .pet{height:min(31vh,340px);width:auto;max-width:78vw}.sheet .pp .pet{width:min(58vw,30vh,240px)}.do{position:absolute;right:0;bottom:6px;display:grid;gap:8px}.do button{width:50px;height:50px;border-radius:50%;background:#fff;padding:10px;box-shadow:0 1px 5px #0b1f1930}.do button:active{background:var(--mist)}.do svg,.fx svg{width:100%;height:100%}
+.fx{position:absolute;inset:0;pointer-events:none}.fx span{position:absolute;width:34px;height:34px}.ht{top:30%;animation:up 1.4s ease-out forwards}.fd{left:88%;top:80%;width:46px!important;height:46px!important;animation:feed 1.2s ease-in forwards}.bl{left:10%;top:84%;width:42px!important;height:42px!important;animation:ball 1.6s linear forwards}.pp.hop{animation:hop .5s ease-in-out 3}.pp.nod .headg{animation:nod .28s ease-in-out 4}
+@keyframes up{from{transform:scale(.4);opacity:0}25%{opacity:1}to{transform:translateY(-90px) scale(1.1);opacity:0}}@keyframes feed{70%{opacity:1}to{left:46%;top:44%;transform:scale(.35);opacity:0}}@keyframes ball{25%{transform:translate(12vw,-90px) rotate(180deg)}50%{transform:translate(24vw,0) rotate(360deg)}75%{transform:translate(12vw,-70px) rotate(220deg)}to{transform:translate(0,0) rotate(0)}}@keyframes hop{50%{transform:translateY(-26px)}}@keyframes nod{50%{transform:translateY(5px)}}
+.lf{position:absolute;left:0;bottom:6px;display:grid;gap:8px}.lf .mini{background:#fff;border:0;box-shadow:0 1px 5px #0b1f1930;font-size:14.5px;padding:6px 12px}.say2:empty{display:none}.say2{font-weight:600}.acts.two{margin:2px 0 8px}.pen .shut .pet{filter:brightness(0) opacity(.34) blur(.8px)!important}.pen .band .hill{height:100%}
+.eds>div{padding:20px 0 16px;max-height:calc(100dvh - 32px);grid-template-rows:auto auto minmax(0,1fr) auto auto;gap:8px}.eds h2{padding-inline:20px}.edp{display:flex;justify-content:center;align-items:end;width:100%;background:var(--mist)}.edp .pet{width:150px}.edp .pet+.pet{width:110px;margin-left:-34px}.ed{overflow-y:auto;width:100%;padding:0 20px 10px;text-align:left}.ed h3{font:700 15px/1.3 Figtree,system-ui,sans-serif;margin:14px 0 7px}.eds .go{width:calc(100% - 40px)}
+.brs{display:flex;gap:8px;overflow-x:auto;margin-inline:-20px;padding:2px 20px 8px}.brs button{flex:none;width:92px;border:1px solid var(--line);border-radius:14px;padding:4px 4px 8px;font-size:12.5px;line-height:1.2;font-weight:600;align-self:stretch;hyphens:auto;overflow-wrap:break-word}.brs .pet *{animation:none}.brs button[aria-pressed=true],.chips button[aria-pressed=true]{background:var(--mist);box-shadow:inset 0 0 0 2px var(--deep)}.chips{display:flex;flex-wrap:wrap;gap:7px}.chips button{border:1px solid var(--line);border-radius:11px;padding:6px 12px;font-weight:600;font-size:14px}
+.sw{display:flex;flex-wrap:wrap;gap:8px}.sw button{width:44px;height:44px;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 1px #14342b40}.sw button[aria-pressed=true]{box-shadow:inset 0 0 0 1px #14342b40,0 0 0 3px #fff,0 0 0 6px var(--deep)}
+.tp{background:var(--mist);border-radius:18px;height:230px;display:flex;align-items:flex-end;justify-content:center;padding:14px;overflow:hidden}.tp.nt{background:linear-gradient(#101a30,#3b4a6e)}.tp .pet{flex:0 1 50%;max-height:100%}.tp.n1 .pet{flex-basis:62%}.tp .pet+.pet{margin-left:-7%}.pg{display:flex;gap:7px;justify-content:center;padding:4px}.pg i{width:8px;height:8px;border-radius:4px;background:#c9d6cf}.pg i.on{width:22px;background:var(--gold)}.tb{display:flex;justify-content:space-between}.trio{display:flex;justify-content:center}.trio .pet{width:30%}
 #pc{width:100%;box-shadow:0 2px 14px #0b1f1940;user-select:auto;-webkit-user-select:auto;-webkit-touch-callout:default}
 </style>
 <style>nav{padding-bottom:env(safe-area-inset-bottom)}.night{padding-bottom:calc(22px + env(safe-area-inset-bottom))}</style>
@@ -312,7 +319,83 @@ const TX = {"tab_home": {"de": "Zuhause", "en": "Home", "fr": "Maison", "es": "C
 "bk_no": {"de": "Die Datei konnte nicht gespeichert werden.", "en": "The file could not be saved.", "fr": "Le fichier n’a pas pu être enregistré.", "es": "No se pudo guardar el archivo.", "pt": "Não foi possível salvar o arquivo.", "zh": "文件无法保存。"},
 "inst": {"de": "Als App auf den Home-Bildschirm", "en": "Add to your home screen", "fr": "Ajoute l’app à l’écran d’accueil", "es": "Añade la app a la pantalla de inicio", "pt": "Adicione à Tela de Início", "zh": "添加到主屏幕"},
 "inst_d": {"de": "Öffne diese Seite in Safari. Tippe auf das Teilen-Symbol und dann auf „Zum Home-Bildschirm“. Starte Carlo danach nur noch über das neue Symbol, sonst fängst du dort von vorn an.", "en": "Open this page in Safari. Tap the share icon, then “Add to Home Screen”. From then on, always open Carlo from its new icon, or you will start again from scratch.", "fr": "Ouvre cette page dans Safari. Touche l’icône de partage, puis « Sur l’écran d’accueil ». Ensuite, ouvre toujours Carlo avec sa nouvelle icône, sinon tu recommenceras à zéro.", "es": "Abre esta página en Safari. Toca el icono de compartir y luego «Añadir a pantalla de inicio». Después abre Carlo siempre desde su nuevo icono; si no, empezarás de cero.", "pt": "Abra esta página no Safari. Toque no ícone de compartilhar e depois em “Adicionar à Tela de Início”. Depois, abra o Carlo sempre pelo novo ícone, senão você começa do zero.", "zh": "请在 Safari 中打开此页面。点分享图标，再点“添加到主屏幕”。以后请始终从新图标打开 Carlo，否则会从头开始。"},
-"inst_go": {"de": "Trotzdem hier ausprobieren", "en": "Just try it here", "fr": "Essayer ici quand même", "es": "Probar aquí de todos modos", "pt": "Testar aqui mesmo assim", "zh": "先在这里试试"}};
+"inst_go": {"de": "Trotzdem hier ausprobieren", "en": "Just try it here", "fr": "Essayer ici quand même", "es": "Probar aquí de todos modos", "pt": "Testar aqui mesmo assim", "zh": "先在这里试试"},
+"br_haus": {"de": "Hauskatze", "en": "House cat", "fr": "Chat européen", "es": "Gato doméstico", "pt": "Gato doméstico", "zh": "家猫"},
+"br_siam": {"de": "Siam", "en": "Siamese", "fr": "Siamois", "es": "Siamés", "pt": "Siamês", "zh": "暹罗猫"},
+"br_perser": {"de": "Perser", "en": "Persian", "fr": "Persan", "es": "Persa", "pt": "Persa", "zh": "波斯猫"},
+"br_coon": {"de": "Maine Coon", "en": "Maine Coon", "fr": "Maine coon", "es": "Maine Coon", "pt": "Maine Coon", "zh": "缅因猫"},
+"br_brit": {"de": "Britisch Kurzhaar", "en": "British Shorthair", "fr": "British shorthair", "es": "Británico", "pt": "Britânico", "zh": "英国短毛猫"},
+"br_fold": {"de": "Schottische Faltohrkatze", "en": "Scottish Fold", "fr": "Scottish fold", "es": "Fold escocés", "pt": "Fold escocês", "zh": "苏格兰折耳猫"},
+"br_bengal": {"de": "Bengal", "en": "Bengal", "fr": "Bengal", "es": "Bengalí", "pt": "Bengal", "zh": "孟加拉猫"},
+"br_ragdoll": {"de": "Ragdoll", "en": "Ragdoll", "fr": "Ragdoll", "es": "Ragdoll", "pt": "Ragdoll", "zh": "布偶猫"},
+"br_misch": {"de": "Mischling", "en": "Mixed breed", "fr": "Croisé", "es": "Mestizo", "pt": "Vira-lata", "zh": "混血犬"},
+"br_labrador": {"de": "Labrador", "en": "Labrador", "fr": "Labrador", "es": "Labrador", "pt": "Labrador", "zh": "拉布拉多"},
+"br_golden": {"de": "Golden Retriever", "en": "Golden retriever", "fr": "Golden retriever", "es": "Golden retriever", "pt": "Golden retriever", "zh": "金毛犬"},
+"br_schaefer": {"de": "Schäferhund", "en": "Shepherd", "fr": "Berger allemand", "es": "Pastor alemán", "pt": "Pastor-alemão", "zh": "牧羊犬"},
+"br_husky": {"de": "Husky", "en": "Husky", "fr": "Husky", "es": "Husky", "pt": "Husky", "zh": "哈士奇"},
+"br_dackel": {"de": "Dackel", "en": "Dachshund", "fr": "Teckel", "es": "Teckel", "pt": "Dachshund", "zh": "腊肠犬"},
+"br_dalmatiner": {"de": "Dalmatiner", "en": "Dalmatian", "fr": "Dalmatien", "es": "Dálmata", "pt": "Dálmata", "zh": "斑点狗"},
+"br_pudel": {"de": "Pudel", "en": "Poodle", "fr": "Caniche", "es": "Caniche", "pt": "Poodle", "zh": "贵宾犬"},
+"br_mops": {"de": "Mops", "en": "Pug", "fr": "Carlin", "es": "Carlino", "pt": "Pug", "zh": "巴哥犬"},
+"br_corgi": {"de": "Corgi", "en": "Corgi", "fr": "Corgi", "es": "Corgi", "pt": "Corgi", "zh": "柯基犬"},
+"br_beagle": {"de": "Beagle", "en": "Beagle", "fr": "Beagle", "es": "Beagle", "pt": "Beagle", "zh": "比格犬"},
+"br_russell": {"de": "Jack Russell", "en": "Jack Russell", "fr": "Jack Russell", "es": "Jack Russell", "pt": "Jack Russell", "zh": "杰克罗素梗"},
+"br_zwerg": {"de": "Stehohr", "en": "Upright ears", "fr": "Oreilles droites", "es": "Orejas erguidas", "pt": "Orelhas em pé", "zh": "立耳兔"},
+"br_widder": {"de": "Widder", "en": "Lop", "fr": "Bélier", "es": "Belier", "pt": "Orelhas caídas", "zh": "垂耳兔"},
+"br_loewenkopf": {"de": "Löwenkopf", "en": "Lionhead", "fr": "Tête de lion", "es": "Cabeza de león", "pt": "Cabeça de leão", "zh": "狮子头兔"},
+"br_glatt": {"de": "Glatthaar", "en": "Smooth coat", "fr": "Poil lisse", "es": "Pelo liso", "pt": "Pelo liso", "zh": "短毛"},
+"br_rosette": {"de": "Rosette", "en": "Rosette", "fr": "Rosette", "es": "Roseta", "pt": "Roseta", "zh": "卷毛"},
+"br_peru": {"de": "Langhaar", "en": "Long coat", "fr": "Poil long", "es": "Pelo largo", "pt": "Pelo longo", "zh": "长毛"},
+"br_welli": {"de": "Wellensittich", "en": "Budgie", "fr": "Perruche ondulée", "es": "Periquito", "pt": "Periquito", "zh": "虎皮鹦鹉"},
+"br_nymphe": {"de": "Nymphensittich", "en": "Cockatiel", "fr": "Calopsitte", "es": "Ninfa", "pt": "Calopsita", "zh": "玄凤鹦鹉"},
+"br_kanarie": {"de": "Kanarienvogel", "en": "Canary", "fr": "Canari", "es": "Canario", "pt": "Canário", "zh": "金丝雀"},
+"br_agapo": {"de": "Unzertrennliche", "en": "Lovebird", "fr": "Inséparable", "es": "Agapornis", "pt": "Agapórnis", "zh": "牡丹鹦鹉"},
+"br_zebrafink": {"de": "Zebrafink", "en": "Zebra finch", "fr": "Diamant mandarin", "es": "Diamante mandarín", "pt": "Mandarim", "zh": "斑胸草雀"},
+"br_graupapagei": {"de": "Graupapagei", "en": "Grey parrot", "fr": "Gris du Gabon", "es": "Loro gris", "pt": "Papagaio-cinzento", "zh": "灰鹦鹉"},
+"co_orange": {"de": "Orange", "en": "Orange", "fr": "Orange", "es": "Naranja", "pt": "Laranja", "zh": "橘色"},
+"co_gold": {"de": "Gold", "en": "Golden", "fr": "Doré", "es": "Dorado", "pt": "Dourado", "zh": "金色"},
+"co_creme": {"de": "Creme", "en": "Cream", "fr": "Crème", "es": "Crema", "pt": "Creme", "zh": "奶油色"},
+"co_braun": {"de": "Braun", "en": "Brown", "fr": "Brun", "es": "Marrón", "pt": "Marrom", "zh": "棕色"},
+"co_schoko": {"de": "Dunkelbraun", "en": "Dark brown", "fr": "Brun foncé", "es": "Marrón oscuro", "pt": "Marrom-escuro", "zh": "深棕色"},
+"co_schwarz": {"de": "Schwarz", "en": "Black", "fr": "Noir", "es": "Negro", "pt": "Preto", "zh": "黑色"},
+"co_grau": {"de": "Grau", "en": "Grey", "fr": "Gris", "es": "Gris", "pt": "Cinza", "zh": "灰色"},
+"co_weiss": {"de": "Weiß", "en": "White", "fr": "Blanc", "es": "Blanco", "pt": "Branco", "zh": "白色"},
+"co_gruen": {"de": "Grün", "en": "Green", "fr": "Vert", "es": "Verde", "pt": "Verde", "zh": "绿色"},
+"co_tuerkis": {"de": "Türkis", "en": "Turquoise", "fr": "Turquoise", "es": "Turquesa", "pt": "Turquesa", "zh": "青绿色"},
+"co_blau": {"de": "Blau", "en": "Blue", "fr": "Bleu", "es": "Azul", "pt": "Azul", "zh": "蓝色"},
+"co_lila": {"de": "Lila", "en": "Purple", "fr": "Violet", "es": "Lila", "pt": "Lilás", "zh": "紫色"},
+"co_gelb": {"de": "Gelb", "en": "Yellow", "fr": "Jaune", "es": "Amarillo", "pt": "Amarelo", "zh": "黄色"},
+"co_rot": {"de": "Rot", "en": "Red", "fr": "Rouge", "es": "Rojo", "pt": "Vermelho", "zh": "红色"},
+"co_dunkel": {"de": "Dunkel", "en": "Dark", "fr": "Foncé", "es": "Oscuro", "pt": "Escuro", "zh": "深色"},
+"pa_solid": {"de": "Einfarbig", "en": "Plain", "fr": "Uni", "es": "Liso", "pt": "Liso", "zh": "纯色"},
+"pa_tabby": {"de": "Getigert", "en": "Tabby", "fr": "Tigré", "es": "Atigrado", "pt": "Tigrado", "zh": "虎斑"},
+"pa_abz": {"de": "Mit Abzeichen", "en": "With markings", "fr": "Avec marques", "es": "Con marcas", "pt": "Com marcas", "zh": "胸口与脸部异色"},
+"pa_patch": {"de": "Große Flecken", "en": "Large patches", "fr": "Grandes taches", "es": "Manchas grandes", "pt": "Manchas grandes", "zh": "大花斑"},
+"pa_spots": {"de": "Punkte", "en": "Spots", "fr": "Petites taches", "es": "Motas", "pt": "Pintas", "zh": "小斑点"},
+"pa_halves": {"de": "Dreifarbig", "en": "Three colours", "fr": "Tricolore", "es": "Tricolor", "pt": "Tricolor", "zh": "三色"},
+"pa_mask": {"de": "Dunkle Maske", "en": "Dark mask", "fr": "Masque", "es": "Máscara", "pt": "Máscara", "zh": "面罩"},
+"pa_rosette": {"de": "Leopardenmuster", "en": "Leopard print", "fr": "Léopard", "es": "Leopardo", "pt": "Leopardo", "zh": "豹纹"},
+"lk": {"de": "Gestalten", "en": "Design", "fr": "Personnaliser", "es": "Personalizar", "pt": "Personalizar", "zh": "外形"},
+"lk_t": {"de": "Wie sieht dein Tier aus?", "en": "What does your animal look like?", "fr": "À quoi ressemble ton animal ?", "es": "¿Cómo es tu animal?", "pt": "Como é o seu animal?", "zh": "你的动物长什么样？"},
+"lk_d": {"de": "Mach es deinem eigenen Haustier ähnlich.", "en": "Make it look like your own pet.", "fr": "Fais-le ressembler à ton propre animal.", "es": "Haz que se parezca a tu mascota.", "pt": "Deixe-o parecido com o seu bichinho.", "zh": "把它变成你家宠物的样子。"},
+"lk_b": {"de": "Rasse", "en": "Breed", "fr": "Race", "es": "Raza", "pt": "Raça", "zh": "品种"},
+"lk_c": {"de": "Farbe", "en": "Colour", "fr": "Couleur", "es": "Color", "pt": "Cor", "zh": "颜色"},
+"lk_p": {"de": "Muster", "en": "Pattern", "fr": "Motif", "es": "Patrón", "pt": "Padrão", "zh": "花纹"},
+"lk_c2": {"de": "Zweite Farbe", "en": "Second colour", "fr": "Deuxième couleur", "es": "Segundo color", "pt": "Segunda cor", "zh": "第二种颜色"},
+"lk_f": {"de": "Kopffarbe", "en": "Head colour", "fr": "Couleur de la tête", "es": "Color de la cabeza", "pt": "Cor da cabeça", "zh": "头部颜色"},
+"lk_e": {"de": "Augen", "en": "Eyes", "fr": "Yeux", "es": "Ojos", "pt": "Olhos", "zh": "眼睛"},
+"lk_ok": {"de": "Übernehmen", "en": "Save", "fr": "Valider", "es": "Aplicar", "pt": "Aplicar", "zh": "确定"},
+"do_pet": {"de": "Streicheln", "en": "Stroke", "fr": "Caresser", "es": "Acariciar", "pt": "Acariciar", "zh": "抚摸"},
+"do_eat": {"de": "Füttern", "en": "Feed", "fr": "Nourrir", "es": "Dar de comer", "pt": "Alimentar", "zh": "喂食"},
+"do_play": {"de": "Spielen", "en": "Play", "fr": "Jouer", "es": "Jugar", "pt": "Brincar", "zh": "玩耍"},
+"x_pet": {"de": "{n} genießt das.", "en": "{n} loves that.", "fr": "{n} adore ça.", "es": "A {n} le encanta.", "pt": "{n} adora isso.", "zh": "{n}很享受。"},
+"x_eat": {"de": "{n} schmeckt es.", "en": "{n} enjoys the food.", "fr": "{n} se régale.", "es": "A {n} le gusta la comida.", "pt": "{n} gostou da comida.", "zh": "{n}吃得很香。"},
+"x_full": {"de": "{n} ist satt. Später gern wieder!", "en": "{n} is full. Maybe later!", "fr": "{n} n’a plus faim. Plus tard !", "es": "{n} ya no tiene hambre. ¡Luego más!", "pt": "{n} já comeu bastante. Mais tarde!", "zh": "{n}吃饱了，晚点再来吧！"},
+"x_play": {"de": "{n} hat Spaß!", "en": "{n} is having fun!", "fr": "{n} s’amuse bien !", "es": "¡{n} se divierte!", "pt": "{n} está se divertindo!", "zh": "{n}玩得真开心！"},
+"x_tired": {"de": "{n} ist müde vom Spielen und ruht sich aus.", "en": "{n} is tired from playing and needs a rest.", "fr": "{n} a bien joué et se repose.", "es": "{n} ha jugado mucho y ahora descansa.", "pt": "{n} brincou bastante e agora descansa.", "zh": "{n}玩累了，要休息一下。"},
+"x_rest": {"de": "{n} braucht Ruhe. Streicheln tut gut.", "en": "{n} needs rest. Stroking helps.", "fr": "{n} a besoin de repos. Une caresse fait du bien.", "es": "{n} necesita calma. Las caricias ayudan.", "pt": "{n} precisa de descanso. Um carinho faz bem.", "zh": "{n}需要休息，摸摸它会好受些。"},
+"h9": {"de": "Dein Haustier und du", "en": "You and your animal", "fr": "Ton animal et toi", "es": "Tu animal y tú", "pt": "Você e seu animal", "zh": "你和你的动物"},
+"h9_d": {"de": "Tiere von zu Hause gestaltest du selbst: Rasse, Farbe und Muster. Alle deine Tiere kannst du streicheln, füttern und mit ihnen spielen. Wachsen tun sie nur durchs Lernen.", "en": "You design your home animals yourself: breed, colour and pattern. You can stroke, feed and play with all your animals. Only studying makes them grow.", "fr": "Tu personnalises toi-même les animaux de la maison : race, couleur et motif. Tu peux caresser et nourrir tous tes animaux et jouer avec eux. Seule l’étude les fait grandir.", "es": "Tú personalizas los animales de casa: raza, color y patrón. Puedes acariciar y alimentar a todos tus animales y jugar con ellos. Solo crecen cuando estudias.", "pt": "Você personaliza os animais de casa: raça, cor e padrão. Pode acariciar, alimentar e brincar com todos os seus animais. Eles só crescem quando você estuda.", "zh": "家里的动物由你设计：品种、颜色和花纹。你可以抚摸、喂食所有动物，和它们玩耍。只有学习才能让它们长大。"}};
 /* Tierkatalog und Zeichner: jede Tierart ist nur ein Datensatz, gezeichnet wird immer mit denselben Bausteinen. */
 const WORLDS = [
   { n: 'Zuhause', en: 'Home', fr: 'Maison', es: 'Casa', zh: '家', pt: 'Casa', at: 0, need: 3, sky: '#dfe9e2', far: '#a9c4b2', near: '#6f9a83' },
@@ -402,9 +485,38 @@ const WEAR = {
   sterne: { slot: 'aura', d: 1 }
 };
 
+/* Eigenes Haustier: Rasse, Farbe, Muster, zweite Farbe, Augen. b = [Merkmale, Farbe, Muster, Farbe 2, Augen] */
+const COL = { orange: '#e3994e', gold: '#dcb06c', creme: '#efdcb8', braun: '#9c6b43', schoko: '#5e3d2c', schwarz: '#3c3944', grau: '#98a1ab', weiss: '#f8f4ed', gruen: '#86cf4e', tuerkis: '#4fbfae', blau: '#5fb6ea', lila: '#9a86d8', gelb: '#f6d448', rot: '#e2604a' };
+const EYE = { dunkel: '', braun: '#8a5a30', blau: '#4a9fd8', gruen: '#7cb342', gelb: '#f0b429' };
+const FUR = ['orange', 'gold', 'creme', 'braun', 'schoko', 'schwarz', 'grau', 'weiss'], FEATHER = ['gruen', 'tuerkis', 'blau', 'lila', 'gelb', 'orange', 'rot', 'grau', 'weiss', 'schwarz'];
+const LOOKS = {
+  katze: { pat: ['solid', 'tabby', 'abz', 'patch', 'halves', 'mask', 'rosette'], br: {
+    haus: [{}, 'orange', 'tabby', '', 'dunkel'], siam: [{ ear: 'cat' }, 'creme', 'mask', 'schoko', 'blau'], perser: [{ fluff: 1, tail: 'big', ear: 'catS' }, 'weiss', 'solid', '', 'gelb'], coon: [{ fluff: 1, tail: 'big', ear: 'tuft' }, 'braun', 'tabby', '', 'gruen'],
+    brit: [{ ear: 'catS' }, 'grau', 'solid', '', 'gelb'], fold: [{ ear: 'fold' }, 'grau', 'abz', 'weiss', 'gelb'], bengal: [{ ear: 'cat' }, 'gold', 'rosette', 'schoko', 'gruen'], ragdoll: [{ fluff: 1, tail: 'big' }, 'creme', 'mask', 'grau', 'blau'] } },
+  hund: { pat: ['solid', 'abz', 'patch', 'spots', 'halves', 'mask'], br: {
+    misch: [{ ear: 'flop', earD: 1 }, 'orange', 'patch', 'braun', 'dunkel'], labrador: [{ ear: 'flop' }, 'creme', 'solid', '', 'dunkel'], golden: [{ ear: 'flop', tail: 'big', fluff: 1 }, 'gold', 'solid', '', 'dunkel'], schaefer: [{ ear: 'cat', tail: 'big', earD: 1 }, 'braun', 'mask', 'schwarz', 'dunkel'],
+    husky: [{ ear: 'cat', tail: 'big' }, 'grau', 'abz', 'weiss', 'blau'], dackel: [{ ear: 'flop' }, 'schoko', 'abz', 'orange', 'dunkel'], dalmatiner: [{ ear: 'flop', earD: 1 }, 'weiss', 'spots', 'schwarz', 'dunkel'], pudel: [{ ear: 'flop', curl: 1, tail: 'puff' }, 'weiss', 'solid', '', 'dunkel'],
+    mops: [{ ear: 'button', earD: 1, tail: 'puff', wrinkle: 1 }, 'creme', 'mask', 'schwarz', 'dunkel'], corgi: [{ ear: 'cat', tail: 'puff' }, 'orange', 'abz', 'weiss', 'dunkel'], beagle: [{ ear: 'flop', earD: 1 }, 'braun', 'abz', 'weiss', 'dunkel'], russell: [{ ear: 'button', earD: 1 }, 'weiss', 'patch', 'braun', 'dunkel'] } },
+  kaninchen: { pat: ['solid', 'abz', 'patch', 'spots', 'halves', 'mask'], br: { zwerg: [{}, 'gold', 'solid', '', 'dunkel'], widder: [{ ear: 'lop' }, 'grau', 'abz', 'weiss', 'dunkel'], loewenkopf: [{ fluff: 1 }, 'creme', 'solid', '', 'dunkel'] } },
+  meerschwein: { pat: ['halves', 'solid', 'abz', 'patch', 'spots'], br: { glatt: [{}, 'weiss', 'halves', 'braun', 'dunkel'], rosette: [{ tuft: 1, fluff: 1 }, 'orange', 'abz', 'weiss', 'dunkel'], peru: [{ hair: 1, fluff: 1 }, 'creme', 'halves', 'orange', 'dunkel'] } },
+  wellensittich: { bird: 1, br: { welli: [{}, 'gruen', '', 'gelb', 'dunkel'], nymphe: [{ crest: 1, cheek: '#e8813a', beakc: '#b9b2ae' }, 'grau', '', 'gelb', 'dunkel'], kanarie: [{ beak: 'short', beakc: '#d9824f' }, 'gelb', '', 'gelb', 'dunkel'],
+    agapo: [{ beakc: '#f2c7a0' }, 'gruen', '', 'orange', 'dunkel'], zebrafink: [{ beak: 'short', beakc: '#dd5533', cheek: '#c9713a' }, 'grau', '', 'grau', 'dunkel'], graupapagei: [{ beakc: '#2c2a33', btail: '#c93a34' }, 'grau', '', 'weiss', 'gelb'] } }
+};
+const LVAR = { katze: ['haus/orange/tabby//dunkel', 'haus/schwarz/abz/weiss/gelb', 'siam/creme/mask/schoko/blau', 'brit/grau/solid//gruen'], hund: ['misch/orange/patch/braun/dunkel', 'husky/grau/abz/weiss/blau', 'dalmatiner/weiss/spots/schwarz/dunkel', 'dackel/schoko/abz/orange/dunkel'], kaninchen: ['zwerg/gold/solid//dunkel', 'zwerg/weiss/solid//dunkel'], meerschwein: ['glatt/weiss/halves/braun/dunkel', 'glatt/creme/halves/schwarz/dunkel'], wellensittich: ['welli/gruen//gelb/dunkel', 'welli/blau//weiss/dunkel'] };
+const breedLook = (sp, k) => { const b = LOOKS[sp].br[k]; return { b: k, c: b[1], p: b[2], c2: b[3], e: b[4] }; };
+const varLook = (sp, va) => { const [b, c, p, c2, e] = LVAR[sp][va].split('/'); return { b, c, p, c2, e }; };
+const okLook = (sp, l) => { const L = Object.hasOwn(LOOKS, sp) && LOOKS[sp]; return !!(L && l && Object.hasOwn(L.br, l.b) && (L.bird ? FEATHER : FUR).includes(l.c) && (L.bird ? !l.p : L.pat.includes(l.p)) && (!l.c2 || (L.bird ? FEATHER : FUR).includes(l.c2)) && Object.hasOwn(EYE, l.e)); };
+function lookParts(sp, l) {
+  const L = LOOKS[sp], f = L.br[l.b][0], c = COL[l.c], dk = mix(c, '#2a1712', l.c === 'schwarz' ? .5 : l.c === 'weiss' ? .24 : .42), c2 = l.c2 && COL[l.c2], q = { ...f, c, iris: EYE[l.e] };
+  if (L.bird) return { ...q, b: mix(c, '#ffffff', .28), d: dk, face: c2 || mix(c, '#ffffff', .4), wingc: dk };
+  const p = l.p; q.pat = { solid: '', abz: 'fox' }[p] ?? p;
+  q.b = p === 'solid' ? mix(c, '#ffffff', .2) : p === 'abz' ? c2 || '#fdf8f0' : mix(c, '#fffaf0', .6); q.d = p === 'solid' || p === 'abz' ? dk : c2 || dk; q.muzc = p === 'mask' ? mix(q.d, c, .12) : q.b;
+  q.third = l.c2 === 'schwarz' ? '#b5713a' : '#4a3a35'; q.tip = p === 'solid' ? c : p === 'abz' ? q.b : q.d; q.earc = f.earD || p === 'mask' ? (p === 'solid' || p === 'abz' ? dk : q.d) : p === 'abz' || p === 'solid' ? mix(c, dk, .25) : c; return q;
+}
+
 /* mood: 0 munter, 1 krank, 2 Koffer gepackt · calm: schläft während der Runde · sil: nur Umriss */
 function drawPet(sp, va = 0, stage = 3, mood = 0, o = {}) {
-  const S = SPECIES[sp], q = Object.assign({}, S, S.v[va] || {}), id = 'p' + (++uid);
+  const S = SPECIES[sp], q = o.look && okLook(sp, o.look) ? Object.assign({}, S, lookParts(sp, o.look)) : Object.assign({}, S, S.v[va] || {}), id = 'p' + (++uid);
   const INK = '#241d22', wan = x => { const y = mix(full(x), '#8d8478', .1); return mood && !o.calm ? mix(y, '#a7aca4', mood === 1 ? .46 : .3) : y; };
   const c = wan(q.c), b = wan(q.b), d = wan(q.d), sh = mix(c, '#3a2350', .16), eC = wan(q.earc || q.c), eS = mix(eC, '#3a2350', .16);
 /* 0 Baby: runder Kopf, noch ohne Mähne, Hörner und Kamm · 1/2 Jungtier: alles im Ansatz · 3 erwachsen: gestreckter Körper, kleinerer Kopf */
@@ -431,8 +543,11 @@ function drawPet(sp, va = 0, stage = 3, mood = 0, o = {}) {
   if (q.wings) { const W = wan(q.wingsc), D = mix(W, '#1c1020', .3); back += both(() => q.wings === 'bat'
     ? P('M26 -70C48 -112 78 -122 104 -118C98 -104 102 -92 108 -82C96 -82 90 -74 88 -62C78 -68 70 -62 66 -50C56 -56 44 -52 34 -40Z', W) + L('M28 -66C52 -104 78 -118 104 -118M40 -74L88 -62M54 -92L108 -82', D, 3.5)
     : P('M26 -76C46 -112 80 -118 106 -108C104 -96 100 -90 96 -86C100 -78 94 -70 88 -68C88 -58 80 -54 74 -52C70 -42 50 -36 32 -40Z', W) + L('M44 -84C62 -94 80 -96 96 -86M42 -70C58 -76 74 -76 88 -68M40 -56C52 -60 64 -60 74 -52', D, 3.5)); }
+  if (q.btail) back += P('M22 -20C44 -14 62 0 70 6C56 12 34 8 18 -2Z', wan(q.btail));
   if (q.fin) back += P('M-14 -40C-60 -34 -62 -4 -66 -2C-40 2 -20 -6 -10 -14Z', d);
   const star = (rx, ry, n, y, f) => { let s = ''; for (let i = 0; i < n * 2; i++) { const a = Math.PI * i / n, r = i % 2 ? .84 : 1.08; s += (i ? 'L' : 'M') + (Math.sin(a) * rx * r).toFixed(1) + ' ' + (y - Math.cos(a) * ry * r).toFixed(1); } return P(s + 'Z', f); };
+  const soft = (rx, ry, n, y, z, f) => { let t = ''; for (let i = 0; i < n; i++) { const a = 6.283 * (i + .5) / n, x = Math.sin(a) * rx, w = y - Math.cos(a) * ry; t += `<ellipse cx="${x.toFixed(1)}" cy="${w.toFixed(1)}" rx="${z}" ry="${z * 1.45}" fill="${f}" transform="rotate(${(x * .55).toFixed(1)} ${x.toFixed(1)} ${w.toFixed(1)})"/>`; } return t; };
+  if (q.fluff) back += soft(q.hair ? 46 : 41, 32, 14, -38, 10, mix(c, '#3a2350', .09));
   if (q.spikes) back += star(60, 54, 24, -48, wan(q.spikes));
   if (q.wool && !baby) for (let i = 0; i < 12; i++) { const a = i / 12 * 6.283; back += E(Math.sin(a) * 42, -46 - Math.cos(a) * 38, 17, 17, mix(wan(q.wool), '#6b5a8a', i > 2 && i < 8 ? .14 : .03)); }
 
@@ -444,6 +559,7 @@ function drawPet(sp, va = 0, stage = 3, mood = 0, o = {}) {
   if (q.pat === 'zebra') body += both(() => L('M46 -74L16 -64M48 -56L14 -48M48 -38L16 -32M44 -20L18 -16', d, 6));
   if (q.pat === 'giraffe') body += both(() => E(36, -64, 9, 8, d) + E(41, -42, 8, 9, d) + E(34, -20, 7, 7, d));
   if (/^(spots|rosette)$/.test(q.pat || '')) body += E(-34, -58, 6, 5, d) + E(33, -64, 5, 5, d) + E(38, -40, 6, 6, d) + E(-38, -34, 5, 6, d) + E(16, -78, 4, 4, d);
+  if (q.pat === 'patch' && o.look) body += E(-36, -66, 20, 22, d) + E(38, -22, 14, 17, d);
   if (q.pat === 'chest') body += [[-12, -50], [0, -50], [12, -50], [-6, -38], [6, -38], [0, -26], [-12, -26], [12, -26]].map(([x, y]) => L(`M${x - 4} ${y}Q${x} ${y + 5} ${x + 4} ${y}`, d, 2.5)).join('');
   if (q.pat === 'halves') body += E(34, -46, 26, 40, d);
   body += E(0, -45, 45, 45, `url(#${id}g)`) + '</g>';
@@ -464,12 +580,18 @@ function drawPet(sp, va = 0, stage = 3, mood = 0, o = {}) {
     leaf: P('M40 -24C60 -46 88 -42 94 -30C88 -12 62 -4 44 -8Z', eS) + P('M50 -23C64 -36 80 -35 86 -29C80 -18 64 -13 50 -15Z', '#f2bfb2'),
     round: E(38, -38, 19, 19, eS) + E(39, -37, 11, 11, wan(q.earin || (q.earc ? q.d : '#f2b8a6'))),
     small: E(42, -34, 14, 12, eC, 'transform="rotate(30 42 -34)"') + E(43, -33, 8, 7, '#f0b3a6', 'transform="rotate(30 42 -34)"'),
+    catS: P('M14 -36L34 -62Q42 -68 47 -59L54 -18Z', eS) + P('M24 -38L38 -55Q42 -57 44 -51L49 -28Z', eC === c ? '#f6b7b4' : mix(eC, '#ffffff', .3)),
+    fold: P('M14 -40Q36 -66 54 -30Q42 -24 26 -30Z', eS) + L('M20 -38Q36 -46 48 -31', mix(eS, '#1c1020', .3), 2.4),
+    button: P('M18 -42Q46 -62 58 -34Q62 -14 48 -6Q42 -24 20 -34Z', eC) + L('M22 -36Q42 -30 47 -10', mix(eC, '#1c1020', .25), 2.2),
+    lop: P('M16 -42C48 -62 72 -40 71 2C70 36 54 44 47 34C38 18 46 -8 24 -34Z', eS) + P('M52 -36C64 -26 66 -6 65 6C64 24 56 30 52 24C48 10 56 -10 46 -30Z', mix(eS, '#1c1020', .12)),
     ape: E(54, -2, 11, 13, d),
     fin: P('M42 -20C62 -40 80 -40 90 -32C82 -26 84 -20 86 -14C76 -14 74 -8 72 -2C62 -8 52 -6 44 0Z', eS),
     eleph: P('M30 -36C70 -72 112 -44 104 -4C98 32 62 38 42 22Z', eS) + P('M44 -28C70 -52 96 -34 91 -4C86 20 66 26 50 14Z', '#e9b9bd')
   }[q.ear] || '';
-  const rot = { cat: 48, tuft: 48, horse: 52, long: 66, leaf: 34, round: 14, small: 20, eleph: 16, flop: -4 }[q.ear] || 0, piv = q.ear === 'leaf' ? '44 -16' : '34 -26';
+  const rot = { cat: 48, tuft: 48, horse: 52, long: 66, leaf: 34, round: 14, small: 20, eleph: 16, flop: -4, catS: 40, fold: 10, button: 0, lop: 0 }[q.ear] || 0, piv = q.ear === 'leaf' ? '44 -16' : '34 -26';
   if (ear) ears += both(() => `<g class="ear" ${down ? `transform="rotate(${rot} ${piv})"` : ''}>${ear}</g>`);
+  if (q.curl) ears += both(() => [[58, -14, 15], [66, 4, 15], [62, 22, 14]].map(([x, y, z]) => E(x, y, z, z, mix(eC, '#6b5a8a', .1))).join(''));
+  if (q.fluff) ears = soft(51, 40, 16, 7, 12, mix(c, '#3a2350', .09)) + ears;
   if (q.lion) ears = star(56 + 26 * grow, 49 + 27 * grow, 17, 2, mix(wan(q.lion), '#3a1020', .12)) + star(54 + 20 * grow, 47 + 21 * grow, 17, 0, wan(q.lion)) + ears;
   if (q.spikes) ears = star(72, 62, 26, -6, wan(q.spikes)) + star(62, 52, 24, -8, mix(wan(q.spikes), '#ffffff', .18)) + ears;
   if (q.gills) ears += both(() => ['M44 -26C64 -44 78 -44 86 -56', 'M50 -8C74 -14 84 -8 96 -14', 'M48 10C68 18 76 26 90 28'].map(p => L(p, wan(q.gills), 11) + L(p, mix(wan(q.gills), '#ffffff', .35), 4)).join(''));
@@ -493,8 +615,9 @@ function drawPet(sp, va = 0, stage = 3, mood = 0, o = {}) {
   if (pt === 'zebra') head += L('M0 -48V-18M-12 -46L-8 -24M12 -46L8 -24', d, 6) + both(() => L('M24 -44L18 -28M56 -20L38 -14M58 -4L42 -2M56 12L42 9', d, 6));
   if (pt === 'fox') head += both(() => P('M2 14C10 -2 26 6 40 8C54 10 60 6 60 0V60H0Z', b));
   if (pt === 'mask') head += E(0, 12, 32, 32, mix(d, c, .25));
+  if (q.cheek) head += both(() => E(38, 14, 10, 9, wan(q.cheek)));
   if (pt === 'patch') head += E(25, -4, 21, 23, d);
-  if (pt === 'halves') head += P('M12 -50C6 -20 10 10 40 50H60V-50Z', d) + P('M-60 -50H-26C-22 -30 -30 -14 -60 -8Z', '#4a3a35');
+  if (pt === 'halves') head += P('M12 -50C6 -20 10 10 40 50H60V-50Z', d) + P('M-60 -50H-26C-22 -30 -30 -14 -60 -8Z', q.third ? wan(q.third) : '#4a3a35');
   if (pt === 'spots') head += E(-34, -26, 7, 6, d) + E(36, 14, 6, 5, d) + E(6, -36, 6, 5, d) + E(-42, 12, 4, 5, d) + E(34, -28, 4, 4, d);
   if (pt === 'spotsoft') head += E(-30, -30, 5, 4, d) + E(-16, -38, 4, 3, d) + E(28, -34, 5, 4, d) + E(12, -40, 3, 3, d);
   if (pt === 'rosette') head += [[-30, -28], [-10, -38], [12, -38], [32, -26], [-46, -6], [47, -4], [0, -26]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="5" fill="none" stroke="${d}" stroke-width="3.5"/>`).join('');
@@ -511,6 +634,9 @@ function drawPet(sp, va = 0, stage = 3, mood = 0, o = {}) {
   if (q.tuft) top += P('M-20 -42C-16 -62 -4 -56 0 -66C4 -56 18 -62 20 -42C8 -34 -8 -34 -20 -42Z', c);
 
 
+  if (q.curl) [[-26, -38, 14], [-9, -47, 16], [11, -47, 16], [28, -37, 14], [0, -36, 14]].forEach(([x, y, z]) => top += E(x, y, z, z, mix(c, '#ffffff', .12)));
+  if (q.hair) top += both(() => P('M0 -50C26 -54 58 -30 62 14C52 6 46 10 40 2C34 6 30 -4 24 -8C16 -10 8 -22 0 -26Z', mix(c, '#3a2350', .05)));
+  if (q.wrinkle) top += L('M-13 -27Q0 -21 13 -27M-10 -18Q0 -13 10 -18', mix(c, '#3a2350', .34), 2.6);
   if (q.horn === 'uni') top += P(kid ? 'M-6 -32L2 -60L9 -32Z' : 'M-7 -32L2 -88L11 -32Z', '#e6c675') + L(kid ? 'M-3 -40L6 -44' : 'M-4 -44L8 -50M-2 -58L6 -63', '#b28a3c', 2.6);
 
   /* Schnauze, Schnabel, Rüssel */
@@ -523,7 +649,7 @@ function drawPet(sp, va = 0, stage = 3, mood = 0, o = {}) {
   if (q.muz === 'flat') face += P('M-6 16L0 21L6 16', 'none', `stroke="${mix(c, '#ffffff', .55)}" stroke-width="3" stroke-linecap="round"`) + (sad ? L('M-7 32Q0 25 7 32', mix(c, '#ffffff', .55), 3) : L('M0 21V25M-7 26Q0 32 7 26', mix(c, '#ffffff', .55), 3));
   if (q.muz === 'ape') face += both(() => E(4, 14, 1.8, 2.4, INK)) + (sad ? L('M-14 32Q0 23 14 32', INK, 3) : L('M-15 25Q0 37 15 25', INK, 3));
   if (q.beard) face += P('M-9 44Q0 72 9 44Z', wan(q.d));
-  if (q.beak === 'short') face += P('M-12 13Q0 6 12 13Q6 25 0 27Q-6 25 -12 13Z', '#f59a23') + L('M-11 14Q0 19 11 14', '#c46d0c', 2) + (q.comb ? E(-4, 33, 5, 8, '#b93a30') + E(4, 33, 5, 8, '#b93a30') : '');
+  if (q.beak === 'short') face += P('M-12 13Q0 6 12 13Q6 25 0 27Q-6 25 -12 13Z', q.beakc || '#f59a23') + L('M-11 14Q0 19 11 14', q.beakc ? mix(q.beakc, '#3a1020', .35) : '#c46d0c', 2) + (q.comb ? E(-4, 33, 5, 8, '#b93a30') + E(4, 33, 5, 8, '#b93a30') : '');
   if (q.beak === 'hook') face += P('M-10 9Q0 2 10 9Q11 22 0 31Q-11 22 -10 9Z', q.beakc || '#f0a93b') + E(-3, 11, 2.4, 2, '#ffffff88');
   if (q.beak === 'dolph') face += E(0, 25, 22, 14, b) + L(sad ? 'M-13 31Q0 22 13 31' : 'M-15 23Q0 34 15 23', INK, 2.8);
   if (q.smile) face += L(sad ? 'M-14 24Q0 15 14 24' : 'M-17 15Q0 30 17 15', INK, 3);
@@ -534,7 +660,8 @@ function drawPet(sp, va = 0, stage = 3, mood = 0, o = {}) {
   const ex = q.disk ? 22 : 22, ey = 0, eyc = q.wool && va === 0 ? '#ffffff' : INK, inkOn = /redpanda|sloth/.test(pt || '') ? INK : INK;
   const darkFace = mix(c, c, 0) && parseInt(c.slice(1, 3), 16) + parseInt(c.slice(3, 5), 16) + parseInt(c.slice(5, 7), 16) < 330 && !/peng|fox|sloth|ape/.test(pt || '') || pt === 'mask' || (pt === 'sloth');
   const lid = darkFace ? '#fff6ea' : INK;
-  if (o.calm) face += both(() => L(`M${ex - 8} ${ey + 1}Q${ex} ${ey + 8} ${ex + 8} ${ey + 1}`, lid, 3.4));
+  if (o.joy) face += both(() => L(`M${ex - 9} ${ey + 4}Q${ex} ${ey - 9} ${ex + 9} ${ey + 4}`, lid, 3.8) + E(ex + 15, ey + 14, 7, 4.5, '#f08a8a88'));
+  else if (o.calm) face += both(() => L(`M${ex - 8} ${ey + 1}Q${ex} ${ey + 8} ${ex + 8} ${ey + 1}`, lid, 3.4));
   else {
     const eye = both(k => (darkFace || q.iris ? E(ex, ey, 9.6, 9.4, INK) + E(ex, ey, 8, 7.8, q.iris ? full(q.iris) : '#c98f4a') : E(ex, ey, 7.8, 8.2, INK)) + E(ex, ey, q.iris || darkFace ? 4.6 : 6.4, q.iris || darkFace ? 6.2 : 6.8, '#120d12') + E(ex - 2.4 * k, ey - 3, 2.3, 2.3, '#fff'));
     if (mood === 1) face += both(() => (darkFace ? P(`M${ex - 11} ${ey - 6}L${ex + 12} ${ey + 2}Q${ex + 9} ${ey + 14} ${ex} ${ey + 14}Q${ex - 11} ${ey + 13} ${ex - 11} ${ey - 6}Z`, '#fff') : '') + P(`M${ex - 8} ${ey - 4}L${ex + 9} ${ey + 2}Q${ex + 7} ${ey + 12} ${ex} ${ey + 12}Q${ex - 9} ${ey + 11} ${ex - 8} ${ey - 4}Z`, INK) + E(ex - 3, ey + 4, 2.2, 2.2, '#fff') + L(`M${ex - 12} ${ey - 7}L${ex + 12} ${ey + 2}`, lid, 3.2) + L(`M${ex - 7} ${ey + 17}Q${ex} ${ey + 20} ${ex + 7} ${ey + 17}`, '#7d6a96', 2.4));
@@ -551,8 +678,23 @@ function drawPet(sp, va = 0, stage = 3, mood = 0, o = {}) {
   if (o.only) return `<svg viewBox="${vb}" xmlns="http://www.w3.org/2000/svg">${o.only === 'back' ? `<g transform="scale(${bs} ${by})">${capeB}</g>` : wNeck + wHead + aura}</svg>`;
   const g = `<ellipse cx="4" cy="1" rx="${58 * bs + 8}" ry="9" fill="#2b223033"/><g class="breath"><g transform="scale(${bs} ${by})">${back}${capeB}${body}${rug}</g><g class="headg"><g transform="translate(0 ${hy}) scale(${hs})">${ears}${head}${top}${face}</g>${wNeck}${wHead}</g></g>${bag}${aura}${zz}`;
   const name = o.label === undefined ? S.n : o.label;
-  return `<svg class="pet ${mood && !o.calm ? 'low' : ''} ${o.cls || ''}" viewBox="${vb}" ${name ? `role="img" aria-label="${name}"` : 'aria-hidden="true"'} xmlns="http://www.w3.org/2000/svg" ${o.sil ? 'style="filter:brightness(0) opacity(.28)"' : ''}>${g}</svg>`;
+  return `<svg class="pet ${mood && !o.calm ? 'low' : ''} ${o.cls || ''}" viewBox="${vb}" ${name ? `role="img" aria-label="${name}"` : 'aria-hidden="true"'} xmlns="http://www.w3.org/2000/svg" ${o.sil ? 'style="filter:brightness(0) opacity(.3) blur(.8px)"' : ''}>${g}</svg>`;
 }
+
+/* Eine Landschaft je Tierwelt, 800 × 1000. Der Boden beginnt bei etwa y = 380, dort stehen die Tiere. */
+const firTree = (x, y, h, f) => { const w = h * .3; return `<path d="M${x} ${y - h}L${x + w} ${y - h * .45}H${x + w * .55}L${x + w * 1.25} ${y}H${x - w * 1.25}L${x - w * .55} ${y - h * .45}H${x - w}Z" fill="${f}"/>`; };
+const SCN = [
+  () => ({ sky: ['#a9d2e4', '#f4ecd4'], g: '#5c9468', d: '<circle cx="610" cy="120" r="40" fill="#fff3d3"/><path d="M0 330Q130 250 280 306T560 280T800 300V460H0Z" fill="#a5c7a6"/><path d="M0 360Q220 306 430 344T800 330V480H0Z" fill="#83b083"/><path d="M196 356V262H330V356Z" fill="#f3e4cc"/><path d="M180 268L263 200L346 268Z" fill="#b0563d"/><path d="M288 232V204H306V246Z" fill="#8d4330"/><path d="M250 356V308H280V356Z" fill="#7d5237"/><path d="M212 284H238V308H212ZM292 284H318V308H292Z" fill="#8fc0d6" stroke="#fff" stroke-width="4"/><path d="M590 372V300" stroke="#7d5a3b" stroke-width="16"/><circle cx="590" cy="256" r="54" fill="#5a9460"/><circle cx="556" cy="284" r="34" fill="#68a36b"/><circle cx="626" cy="282" r="36" fill="#4f8657"/><circle cx="572" cy="246" r="7" fill="#d5503f"/><circle cx="610" cy="262" r="7" fill="#d5503f"/><circle cx="592" cy="290" r="7" fill="#d5503f"/>' , f: Array.from({ length: 15 }, (_, i) => `<path d="M${i * 58 - 8} 410V356L${i * 58 + 5} 344L${i * 58 + 18} 356V410Z" fill="#fdf8ec"/>`).join('') + '<path d="M0 366H800V376H0ZM0 392H800V402H0Z" fill="#fdf8ec"/>' }),
+  () => ({ sky: ['#b8d8e6', '#fbe7bb'], g: '#94a24a', d: '<circle cx="180" cy="130" r="42" fill="#fff3d3"/><path d="M0 320Q200 262 400 300T800 276V460H0Z" fill="#e4c872"/><path d="M0 352Q260 300 520 336T800 320V480H0Z" fill="#d1ad50"/><path d="M40 344L110 330M190 330L280 318M380 326L470 330M560 336L660 326" stroke="#b8923c" stroke-width="5"/><path d="M470 360V250L545 196L620 250V360Z" fill="#a63f34"/><path d="M456 256L545 188L634 256L622 268L545 208L468 268Z" fill="#f6ecdf"/><path d="M516 360V292H574V360Z" fill="#8a3029" stroke="#f6ecdf" stroke-width="5"/><path d="M516 292L574 360M574 292L516 360" stroke="#f6ecdf" stroke-width="4"/><path d="M532 236H558V262H532Z" fill="#f6ecdf"/><path d="M640 360V230Q640 200 668 200T696 230V360Z" fill="#c8ced3"/><path d="M640 262H696M640 300H696" stroke="#a5aeb5" stroke-width="4"/>', f: '<path d="M60 408V344H76V408ZM240 408V344H256V408ZM420 408V344H436V408ZM600 408V344H616V408ZM770 408V344H786V408ZM0 356H800V368H0ZM0 382H800V394H0Z" fill="#8a6540"/><ellipse cx="300" cy="404" rx="42" ry="30" fill="#e0b95a"/><ellipse cx="300" cy="404" rx="24" ry="17" fill="none" stroke="#b98f38" stroke-width="5"/>' }),
+  () => ({ sky: ['#a9c9cf', '#f0e6cc'], g: '#3f7058', d: '<circle cx="590" cy="130" r="42" fill="#fff3d3"/><path d="M0 300L110 220L210 268L330 170L440 250L540 200L650 270L740 220L800 262V460H0Z" fill="#a3bdb9"/><path d="M0 330Q200 286 400 316T800 300V460H0Z" fill="#6f9a8c"/>' + [30, 100, 160, 236, 300, 372, 440, 520, 590, 660, 730, 790].map((x, i) => firTree(x, 372, 110 + i * 37 % 60, '#4c7a6a')).join(''), f: firTree(60, 430, 260, '#2f5a49') + firTree(214, 416, 200, '#386655') + firTree(748, 430, 270, '#2f5a49') + firTree(600, 414, 190, '#386655') + '<path d="M240 408Q252 384 268 408ZM548 412Q564 384 584 412Z" fill="#c0503c"/><path d="M250 418V406H258V418ZM561 422V408H571V422Z" fill="#f3e6d2"/>' }),
+  () => ({ sky: ['#f3a75c', '#fde3ac'], g: '#c08a42', d: '<circle cx="250" cy="236" r="84" fill="#fff0c4"/><circle cx="250" cy="236" r="112" fill="#fff0c4" opacity=".35"/><path d="M380 326L480 214Q520 196 566 214L700 326Z" fill="#c98f6b"/><path d="M462 234L480 214Q520 196 566 214L586 230L560 240L540 228L516 246L494 230Z" fill="#fbefe0"/><path d="M0 330Q200 300 420 322T800 310V460H0Z" fill="#dfae62"/>', f: '<g fill="#5d3f26" transform="translate(-62 0)"><path d="M640 410C640 350 624 320 596 292L604 286C628 308 640 322 646 344C652 318 668 300 690 284L698 290C668 320 658 350 660 410Z"/><path d="M500 292C524 262 580 256 620 268C660 246 740 250 772 286C740 300 700 292 672 300C620 312 552 308 500 292Z" fill="#6f7a35"/><path d="M536 276C570 246 640 240 700 254C660 262 600 268 536 276Z" fill="#8a9443"/></g><g transform="translate(92 0)"><path d="M96 402C96 366 88 350 74 336L80 332C92 342 98 352 100 362C104 348 114 338 126 330L132 334C112 350 108 368 108 402Z" fill="#7a5532"/><path d="M26 338C46 316 90 312 112 320C140 312 176 322 186 338C150 348 70 350 26 338Z" fill="#87903f"/></g>' + [20, 190, 250, 330, 420, 500, 570, 720, 780].map(x => `<path d="M${x} 418Q${x - 4} 392 ${x - 16} 380M${x + 4} 418Q${x + 4} 388 ${x + 4} 372M${x + 8} 418Q${x + 12} 394 ${x + 24} 384" fill="none" stroke="#9a6f2c" stroke-width="5" stroke-linecap="round"/>`).join('') }),
+  () => ({ sky: ['#8fc4de', '#e9f4f6'], g: '#e4eff4', d: '<circle cx="600" cy="116" r="36" fill="#fff8df"/><path d="M0 306L70 214L130 262L200 160L300 306Z" fill="#c3dfea"/><path d="M200 160L300 306H214L190 230Z" fill="#a5cbdb"/><path d="M500 306L560 226L610 250L680 176L790 306Z" fill="#cfe6ee"/><path d="M680 176L790 306H700L672 244Z" fill="#abd0df"/><path d="M0 300H800V470H0Z" fill="#4f93b4"/><path d="M40 322H150M240 336H330M420 318H540M620 340H740M120 352H220M500 356H590" stroke="#8fc2d8" stroke-width="5" stroke-linecap="round"/><path d="M330 330L370 286L410 300L440 330Z" fill="#f4fafc"/><path d="M370 286L410 300L440 330H384Z" fill="#c9e2ec"/>', f: '<path d="M0 384Q90 360 190 376T420 370T640 378T800 366V430H0Z" fill="#f7fbfc"/><path d="M0 398Q90 376 190 392T420 386T640 394T800 382V440H0Z" fill="#cfe3ec"/><path d="M660 372L690 300L716 330L744 278L790 372Z" fill="#dceef4"/><path d="M744 278L790 372H740L730 330Z" fill="#b3d5e2"/>' }),
+  () => ({ sky: ['#8cc5a2', '#e4efc4'], g: '#2f6a4a', d: '<path d="M0 60Q200 180 400 120T800 90V460H0Z" fill="#a9d3a4" opacity=".7"/><path d="M350 380V160H440V380Z" fill="#dff2f0"/><path d="M366 380V160M392 380V160M420 380V160" stroke="#b8dfe0" stroke-width="6"/><path d="M0 170Q120 130 240 170T360 210V390H0ZM430 210Q540 140 660 170T800 140V390H430Z" fill="#6bab7c"/><path d="M0 250Q110 210 230 256T370 300V400H0ZM420 300Q520 236 640 262T800 230V400H420Z" fill="#4b8f66"/><ellipse cx="395" cy="374" rx="90" ry="16" fill="#8fd0d4"/>', f: '<path d="M90 420V0H128V420Z" fill="#5a4630"/><path d="M700 420V0H746V420Z" fill="#5a4630"/><path d="M128 40C220 180 250 60 330 0M700 60C640 190 560 130 520 0" fill="none" stroke="#3f7a4c" stroke-width="7"/>' + [[60, 10, 1], [250, -10, .8], [560, -10, .8], [760, 10, 1]].map(([x, y, k]) => `<g transform="translate(${x} ${y}) scale(${k})" fill="#2c7048"><path d="M0 0C-40 40 -60 90 -56 150C-24 120 0 70 0 0Z"/><path d="M0 0C-10 60 0 120 26 164C44 116 34 54 0 0Z" fill="#3a8658"/><path d="M0 0C40 30 84 70 96 130C52 118 14 74 0 0Z"/></g>`).join('') + [30, 180, 300, 500, 620, 780].map((x, i) => `<g transform="translate(${x} 424)" fill="${i % 2 ? '#2a6343' : '#3a8155'}"><path d="M0 0C-50 -30 -62 -60 -64 -86C-30 -74 -6 -44 0 0C-6 -50 0 -84 14 -108C30 -74 22 -34 0 0C14 -40 40 -66 70 -72C64 -40 36 -12 0 0Z"/></g>`).join('') + '<g fill="#e2637a"><circle cx="212" cy="396" r="9"/><circle cx="226" cy="388" r="9"/><circle cx="222" cy="403" r="9"/></g><circle cx="220" cy="396" r="5" fill="#f7d35e"/>' }),
+  () => ({ sky: ['#8f9ccb', '#f3dfe4'], g: '#6d8a72', d: '<circle cx="200" cy="130" r="36" fill="#fff6e2"/><path d="M0 330L120 190L190 250L330 90L450 240L560 150L700 270L800 200V460H0Z" fill="#8886ae"/><path d="M330 90L382 156L350 176L330 150L304 180L278 150ZM120 190L152 218L120 232L92 222ZM560 150L606 190L570 204L546 190L520 206Z" fill="#fbfaff"/><path d="M0 320Q180 270 380 306T800 280V460H0Z" fill="#9fa7bd" opacity=".85"/><path d="M0 344Q220 310 440 336T800 324V460H0Z" fill="#7f9a90"/>', f: [[60, 24], [164, 18], [206, 22], [574, 20], [620, 24], [730, 18]].map(([x, w], i) => `<path d="M${x} 430V${40 + i * 23 % 60}H${x + w}V430Z" fill="${i % 2 ? '#7da55c' : '#6b954f'}"/>` + [110, 190, 270, 350].map(y => `<path d="M${x - 2} ${y + i * 13 % 40}H${x + w + 2}" stroke="#4e7439" stroke-width="5"/>`).join('') + `<path d="M${x + w} ${110 + i * 13 % 40}q44 -18 66 10q-34 14 -66 -10ZM${x} ${190 + i * 13 % 40}q-44 -20 -66 8q34 16 66 -8Z" fill="#87b163"/>`).join('') }),
+  () => ({ sky: ['#2d2856', '#a56ba0'], g: '#3b3168', d: Array.from({ length: 40 }, (_, i) => `<circle cx="${i * 197 % 800}" cy="${i * 113 % 290}" r="${1.2 + i % 3 * .7}" fill="#fff" opacity="${.4 + i % 4 * .15}"/>`).join('') + '<path d="M0 120C160 40 300 190 460 90S700 40 800 110V170C700 110 600 160 460 160S160 120 0 190Z" fill="#7be0c3" opacity=".28"/><circle cx="610" cy="120" r="44" fill="#ffeecb"/><circle cx="592" cy="108" r="38" fill="#4a3d72" opacity=".22"/><path d="M0 330L110 220L200 280L320 190L450 300L570 230L680 300L800 230V460H0Z" fill="#6a4d8c"/><g fill="#52407a"><path d="M330 320V210L346 186L362 210V320ZM372 320V170L394 132L416 170V320ZM426 320V214L442 190L458 214V320ZM320 262H470V330H320Z"/></g><path d="M388 200H400V222H388ZM340 236H350V252H340ZM436 238H446V254H436Z" fill="#ffd98a"/><path d="M90 236Q150 214 214 236Q196 292 152 306Q108 292 90 236Z" fill="#7a5a4e"/><path d="M84 238Q150 206 220 238Q150 256 84 238Z" fill="#69b08a"/><path d="M150 232V206" stroke="#6b4a3e" stroke-width="7"/><circle cx="150" cy="194" r="22" fill="#e58fb6"/>', f: '<path d="M0 372Q200 340 400 366T800 350V460H0Z" fill="#4c3d7c"/><g><g transform="translate(120 0)"><path d="M70 420L90 330L112 420Z" fill="#8fe0e8"/><path d="M104 424L130 360L148 424Z" fill="#c08fe0"/></g><g transform="translate(-126 0)"><path d="M690 424L716 322L742 424Z" fill="#c08fe0"/><path d="M736 424L756 366L774 424Z" fill="#8fe0e8"/></g></g><g fill="#ffd98a"><circle cx="230" cy="396" r="5"/><circle cx="300" cy="376" r="4"/><circle cx="540" cy="388" r="5"/><circle cx="620" cy="370" r="4"/></g>' })
+];
+const sceneIn = (w, id, nt) => { const s = SCN[w](), g2 = mix(s.g, '#16281f', .16), g3 = mix(s.g, '#16281f', .32); return `<defs><linearGradient id="${id}" x2="0" y2="1"><stop stop-color="${s.sky[0]}"/><stop offset=".36" stop-color="${s.sky[1]}"/></linearGradient></defs><rect y="-700" width="800" height="701" fill="${s.sky[0]}"/><rect width="800" height="1000" fill="url(#${id})"/>${s.d}<path d="M0 390Q200 366 400 384T800 376V1000H0Z" fill="${s.g}"/>${s.f}<path d="M0 420Q220 396 430 416T800 408V1000H0Z" fill="${s.g}"/><path d="M0 610Q240 570 480 606T800 590V1000H0Z" fill="${g2}"/><path d="M0 800Q260 760 520 796T800 780V1000H0Z" fill="${g3}"/>` + (nt ? `<rect y="-700" width="800" height="1700" fill="#0b1433" opacity=".74"/>${Array.from({ length: 34 }, (_, i) => `<circle cx="${i * 197 % 800}" cy="${i * 71 % 300}" r="${1 + i % 3 * .6}" fill="#fff" opacity="${.35 + i % 4 * .15}"/>`).join('')}<circle cx="610" cy="124" r="40" fill="#f4ead0"/><circle cx="610" cy="124" r="78" fill="#f4ead0" opacity=".1"/>` : ''); };
+const scene = (w, id, nt, vb = '0 0 800 1000', par = 'xMidYMin slice') => `<svg viewBox="${vb}" preserveAspectRatio="${par}" aria-hidden="true">${sceneIn(w, id, nt)}</svg>`;
 
 {
 const $ = s => document.querySelector(s), m = $('#m'), nav = $('#nav'), ov = $('#ov');
@@ -570,7 +712,7 @@ const load = d => { try { S = Object.assign(fresh(), JSON.parse(localStorage.get
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch {} };
 const day = t => { const d = new Date(t); return d.getFullYear() + '-' + d.getMonth() + '-' + d.getDate(); };
 const dt = t => new Date(t).toLocaleDateString(lang(), { day: 'numeric', month: 'long' });
-const need = p => WORLDS[SPECIES[p.sp].w].need, kidAt = p => Math.ceil(need(p) * .4), stage = p => p.g >= need(p) ? 3 : p.g >= kidAt(p) ? 1 : 0, AGE = ['baby', 'kid', 'kid', 'adult'], pic = (p, o) => drawPet(p.sp, p.va, stage(p), p.mood, { wear: p.wear, ...o });
+const need = p => WORLDS[SPECIES[p.sp].w].need, kidAt = p => Math.ceil(need(p) * .4), stage = p => p.g >= need(p) ? 3 : p.g >= kidAt(p) ? 1 : 0, AGE = ['baby', 'kid', 'kid', 'adult'], pic = (p, o) => drawPet(p.sp, p.va, stage(p), p.mood, { wear: p.wear, look: p.look, ...o });
 const open = i => S.total >= WORLDS[i].at, today = () => S.log.filter(l => l.ok && day(l.t) === day(Date.now())).length, full4 = () => !S.set.fast && today() >= DAYCAP;
 const unit = () => S.set.fast ? 1000 : 60000, grace = () => S.set.fast ? 3000 : 20000, rd = n => n === 1 ? T('r1') : T('rn', { x: n }), af = n => n === 1 ? T('after1') : T('aftern', { x: n }), inR = n => n === 1 ? T('soon_1') : T('soon_in', { r: rd(n) });
 const pickName = not => { const used = [...S.pets, ...S.zoo].map(p => p.name).concat(not || []), f = NAMES.filter(n => !used.includes(n)); return (f.length ? f : NAMES)[Math.floor(Math.random() * (f.length || NAMES.length))]; };
@@ -590,28 +732,28 @@ const BOX = { head: '-66 -100 132 78', face: '-56 -30 112 60', neck: '-44 -20 88
 const icon = k => { const w = WEAR[k]; return `<svg class="wi" viewBox="${BOX[w.slot]}" aria-hidden="true">${w.slot === 'aura' ? [[0, -15, 44], [-60, 22, 20], [58, -52, 24], [52, 34, 15]].map(a => spark(...a)).join('') : (w.b || '') + (w.b ? `<g transform="translate(0 -76)">${w.d}</g>` : w.d)}</svg>`; };
 const find = id => [...S.pets, ...S.zoo].find(x => x.id === +id);
 
-/* Landschaft */
-const firs = (n, y, h, f, k = 97) => Array.from({ length: n }, (_, i) => { const x = (i * k + 31) % 820 - 10, t = h * (.65 + (i * 37 % 50) / 100), w = t * .3; return `<path d="M${x} ${y - t}L${x + w} ${y - t * .45}H${x + w * .55}L${x + w * 1.25} ${y + 12}H${x - w * 1.25}L${x - w * .55} ${y - t * .45}H${x - w}Z" fill="${f}"/>`; }).join('');
-const land = (id, c, more = '') => `<svg viewBox="0 0 800 1000" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs><linearGradient id="${id}" x2="0" y2="1"><stop stop-color="${c[0]}"/><stop offset=".62" stop-color="${c[1]}"/></linearGradient><linearGradient id="${id}f" x2="0" y2="1"><stop stop-color="${c[1]}" stop-opacity="0"/><stop offset="1" stop-color="${c[1]}" stop-opacity=".75"/></linearGradient></defs><rect width="800" height="1000" fill="url(#${id})"/>${more}
-<path d="M0 520L90 440L170 492L290 372L380 452L470 402L590 492L690 422L800 500V1000H0Z" fill="${c[2]}"/><path d="M0 600L120 520L240 580L360 498L500 590L620 528L800 610V1000H0Z" fill="${c[3]}"/><rect y="460" width="800" height="200" fill="url(#${id}f)"/>
-${firs(15, 676, 96, c[4])}<path d="M0 660Q180 622 400 660T800 640V1000H0Z" fill="${c[4]}"/><path d="M0 760Q220 700 460 752T800 730V1000H0Z" fill="${c[5]}"/>${firs(5, 800, 190, c[6], 211)}<path d="M0 850Q300 800 800 846V1000H0Z" fill="${c[6]}"/></svg>`;
-const meadow = land('dl', ['#a9c9cf', '#f6e3c3', '#a3bdb9', '#7ba198', '#4f7f70', '#5f8f74', '#356353'], '<circle cx="585" cy="330" r="46" fill="#fff3d3"/><circle cx="585" cy="330" r="90" fill="#fff3d3" opacity=".35"/>');
-const night = land('nt', ['#101a30', '#3b4a6e', '#34456a', '#293858', '#1c2a45', '#16223a', '#0e1829'], `<circle cx="600" cy="190" r="42" fill="#f4ead0"/><circle cx="600" cy="190" r="84" fill="#f4ead0" opacity=".1"/>${Array.from({ length: 42 }, (_, i) => `<circle cx="${(i * 197) % 800}" cy="${(i * 113) % 420}" r="${1 + i % 3 * .6}" fill="#fff" opacity="${.35 + (i % 4) * .15}"/>`).join('')}`);
-document.body.insertAdjacentHTML('afterbegin', `<div class="scene">${meadow}</div>`);
+/* Landschaft: passt zur Welt des gewählten Tiers */
+document.body.insertAdjacentHTML('afterbegin', '<div class="scene"></div>');
+let scW = -1;
+const setScene = w => { if (w !== scW) { scW = w; $('.scene').innerHTML = scene(w, 'dls'); } };
+const shade = k => drawPet(k, 0, 3, 0, { sil: 1, label: '' });   // noch nicht freigeschaltet: nur der Umriss
 const IC = { home: '<path d="M4 13 13 4l9 9v9h-6v-6h-6v6H4z"/>', zoo: '<circle cx="7" cy="9" r="3"/><circle cx="13" cy="6" r="3"/><circle cx="19" cy="9" r="3"/><path d="M13 12c5 0 8 5 6 9-1 2-4 1-6 1s-5 1-6-1c-2-4 1-9 6-9z"/>', aw: '<path d="M7 3h12v2h4v3c0 3-2 5-5 5-1 2-2 3-4 3v3h4v3H8v-3h4v-3c-2 0-3-1-4-3-3 0-5-2-5-5V5h4zM5 7v1c0 1 1 3 2 3V7zm14 4c1 0 2-2 2-3V7h-2z" fill-rule="evenodd"/>', diary: '<path d="M5 3h14a2 2 0 0 1 2 2v18H7a3 3 0 0 1-3-3V4zM8 8v2h9V8zM8 13v2h7v-2z" fill-rule="evenodd"/>' };
 const ico = k => `<svg viewBox="0 0 26 26" fill="currentColor" aria-hidden="true">${IC[k]}</svg>`;
 
+const r_ = () => S.round;
 function draw() {
   save(); document.documentElement.lang = lang() === 'zh' ? 'zh-Hans' : lang() === 'pt' ? 'pt-BR' : lang();
   const r = S.round; nav.hidden = !!r || !S.age || !S.tut || !S.pets.length && !S.zoo.length && !S.log.length; nav.style.display = nav.hidden ? 'none' : '';
   nav.innerHTML = [['home', T('tab_home')], ['zoo', T('tab_zoo')], ['aw', T('tab_aw')], ['diary', T('tab_diary')]].map(([k, n]) => `<button data-a="view" data-v="${k}" ${view === k ? 'aria-current="page"' : ''}>${ico(k)}${n}</button>`).join('');
+  $('.scene').classList.toggle('soft', !r_() && (view === 'choose' || !S.pets.length));
+  setScene(S.age && S.tut && view === 'home' && S.pets.length ? SPECIES[(S.pets[S.cur] || S.pets[0]).sp].w : 0);
   if (r) return drawRound();
   if (WEB && !S.age && !tryHere && /iPhone|iPad/.test(navigator.userAgent) && !navigator.standalone) return install();
   if (!S.age) return askAge();
   if (!S.tut) return tutorial();
   ({ home: S.pets.length ? home : choose, choose, zoo, aw: trophies, diary })[view](); 
 }
-const later = i => `<section class="later"><div class="lh"><h2>${wN(i)}</h2><span>${inR(WORLDS[i].at - S.total)}</span></div><div class="grid small">${kinds(i).map(k => `<div>${drawPet(k, 0, 3, 0, { label: '' })}<b>${spN(k)}</b></div>`).join('')}</div></section>`;
+const later = i => `<section class="later"><div class="lh"><h2>${wN(i)}</h2><span>${inR(WORLDS[i].at - S.total)}</span></div><div class="grid small">${kinds(i).map(k => `<div>${shade(k)}<b>${spN(k)}</b></div>`).join('')}</div></section>`;
 function choose() {
   const first = !S.pets.length && !S.zoo.length && !S.log.length, op = WORLDS.map((w, i) => i).filter(open).reverse(), cl = WORLDS.map((w, i) => i).filter(i => !open(i));
   m.innerHTML = `<div class="wide pick"><button class="help" data-a="help" aria-label="${T('h_open')}">?</button><button class="gear" data-a="gear">${T('settings')}</button><h1>${T('pick_title')}</h1><p>${T(first ? 'pick_first' : 'pick_more')}</p>
@@ -631,20 +773,20 @@ const SAY = p => T(p.mood === 1 ? 'say_sick' : p.mood === 2 ? S.set.noexit ? 'sa
 function home() {
   S.cur = Math.min(S.cur, S.pets.length - 1); const p = S.pets[S.cur], n = need(p), left = n - p.g, nx = WORLDS.findIndex((w, i) => !open(i));
   m.innerHTML = `<div class="col home"><div class="top">${S.pets.map((x, i) => `<button class="slot" data-a="cur" data-v="${i}" aria-pressed="${i === S.cur}" aria-label="${esc(x.name)}">${pic(x, { label: '', tight: 1 })}</button>`).join('')}${S.pets.length < SLOTS ? `<button class="slot add" data-a="view" data-v="choose" aria-label="${T('new_animal')}">+</button>` : ''}<button class="help" data-a="help" aria-label="${T('h_open')}">?</button><button class="gear" data-a="gear">${T('settings')}</button></div>
-  ${brkOn() ? `<div class="brk" id="brk"><span></span><button class="mini" data-a="brkEnd">${T('brk_skip')}</button></div>` : ''}<div class="stage"><p class="say ${p.mood ? 'warn' : ''}">${esc(full4() ? T('say_full') : SAY(p))}</p>${pic(p)}</div>
-  <div class="card"><div class="nm"><h2>${esc(p.name)}</h2><button class="ghost" data-a="rename">${T('name_edit')}</button><button class="mini" data-a="dress" data-v="${p.id}">${T('dress')}</button></div>
-  <div class="ages">${[0, 1, 3].map(a => `<span class="${stage(p) === a ? 'now' : ''}">${drawPet(p.sp, p.va, a, 0, { label: '' })}${T(AGE[a])}</span>`).join('')}</div>
+  ${brkOn() ? `<div class="brk" id="brk"><span></span><button class="mini" data-a="brkEnd">${T('brk_skip')}</button></div>` : ''}<div class="stage"><p class="say ${p.mood ? 'warn' : ''}">${esc(full4() ? T('say_full') : SAY(p))}</p>${petBox(p, `<div class="lf">${LOOKS[p.sp] ? `<button class="mini" data-a="look" data-v="${p.id}">${T('lk')}</button>` : ''}<button class="mini" data-a="dress" data-v="${p.id}">${T('dress')}</button></div>`)}</div>
+  <div class="card"><div class="nm"><h2>${esc(p.name)}</h2><button class="ghost" data-a="rename">${T('name_edit')}</button></div>
+  <div class="ages">${[0, 1, 3].map(a => `<span class="${stage(p) === a ? 'now' : ''}">${drawPet(p.sp, p.va, a, 0, { label: '', look: p.look })}${T(AGE[a])}</span>`).join('')}</div>
   <div class="dots" role="img" aria-label="${T('grown_of', { x: p.g, y: n })}">${Array.from({ length: n }, (_, i) => `<i class="${i < p.g ? 'on' : ''}"></i>`).join('')}</div>
   <p class="note">${cap(p.mood ? T('to_well', { r: rd(p.mood) }) : p.g < kidAt(p) ? T('to_kid', { r: rd(kidAt(p) - p.g) }) : T('to_adult', { r: rd(left) }))}</p>
   <div class="segs" role="group">${SUBJ.map(s => `<button data-a="subj" data-v="${s}" aria-pressed="${S.subj === s}">${fN(s)}</button>`).join('')}</div>
   <div class="segs" role="group">${[10, 15, 20, 25].map(l => `<button data-a="len" data-v="${l}" aria-pressed="${S.len === l}">${T('min', { x: l })}</button>`).join('')}</div>
   <button class="go" data-a="start">${T('start')}</button></div>
-  ${nx > 0 ? `<button class="soon" data-a="view" data-v="choose"><span><b>${T('soon', { w: wN(nx) })}</b>${inR(WORLDS[nx].at - S.total)}</span>${kinds(nx).slice(0, 4).map(k => drawPet(k, 0, 3, 0, { label: '' })).join('')}</button>` : ''}</div>`;
+  ${nx > 0 ? `<button class="soon" data-a="view" data-v="choose"><span><b>${T('soon', { w: wN(nx) })}</b>${inR(WORLDS[nx].at - S.total)}</span>${kinds(nx).slice(0, 4).map(shade).join('')}</button>` : ''}</div>`;
   brkTick();
 }
 function drawRound() {
   const r = S.round, p = S.pets.find(x => x.id === r.id);
-  m.innerHTML = `<div class="night"><div class="scn">${night}</div><div><div class="time" id="tm"></div><div class="bar"><i id="br"></i></div></div>${pic(p, { calm: 1, tight: 1 })}<div style="display:grid;gap:8px;justify-items:center"><h2>${esc(T('sleeps', { n: p.name }))}</h2><p id="hint"></p><div>${r.used ? '' : `<button class="ghost" data-a="pause">${T('pause')}</button>`}<button class="ghost" data-a="stop">${T('stop')}</button></div></div></div>`;
+  m.innerHTML = `<div class="night"><div class="scn">${scene(SPECIES[p.sp].w, 'nts', 1)}</div><div><div class="time" id="tm"></div><div class="bar"><i id="br"></i></div></div>${pic(p, { calm: 1, tight: 1 })}<div style="display:grid;gap:8px;justify-items:center"><h2>${esc(T('sleeps', { n: p.name }))}</h2><p id="hint"></p><div>${r.used ? '' : `<button class="ghost" data-a="pause">${T('pause')}</button>`}<button class="ghost" data-a="stop">${T('stop')}</button></div></div></div>`;
   step();
 }
 const leftMs = r => r.len * unit() - ((r.pausedAt || Date.now()) - r.start - r.off);
@@ -661,7 +803,7 @@ function step() {
 setInterval(() => { step(); brkTick(); }, 500);
 const sheet = (h, c = '') => { ov.innerHTML = `<div class="sheet ${c}" role="dialog" aria-modal="true"><div>${h}</div></div>`; const b = ov.querySelector('input:not([type=checkbox]),.go'); b && b.focus({ preventScroll: true }); };
 const close = () => { ov.innerHTML = ''; draw(); };
-const log = ok => { const r = S.round, p = S.pets.find(x => x.id === r.id); S.log.push({ t: Date.now(), min: r.len, subj: r.subj, ok, name: p.name, sp: p.sp, va: p.va }); return p; };
+const log = ok => { const r = S.round, p = S.pets.find(x => x.id === r.id); S.log.push({ t: Date.now(), min: r.len, subj: r.subj, ok, name: p.name, sp: p.sp, va: p.va, look: p.look }); return p; };
 function start() { warned = false; S.brk = 0; const p = S.pets[S.cur]; S.round = { id: p.id, start: Date.now(), len: S.len, subj: S.subj, off: 0, pausedAt: 0, used: false, seen: Date.now() }; awake(); draw(); }
 function finish() {
   const capped = full4(), p = log(true), was = p.mood, st0 = stage(p), old = S.total; S.round = null; S.undo = null; p.rounds = (p.rounds || 0) + 1;
@@ -684,7 +826,7 @@ function abort() {
   view = 'home';
   const N = { n: esc(p.name) };
   if (p.mood > 2) {
-    S.pets = S.pets.filter(x => x !== p); S.gone.push({ id: p.id, name: p.name, sp: p.sp, va: p.va, t: Date.now() }); draw();
+    S.pets = S.pets.filter(x => x !== p); S.gone.push({ id: p.id, name: p.name, sp: p.sp, va: p.va, look: p.look, t: Date.now() }); draw();
     sheet(`<h1>${T('m_gone', N)}</h1><svg viewBox="-90 -48 180 80" width="180" role="img" aria-label="${T('basket')}"><ellipse cy="22" rx="70" ry="8" fill="#10201b" opacity=".2"/><path d="M-66 -22H66L52 22H-52Z" fill="#8a6440"/><path d="M-62 -8H62M-57 7H57" stroke="#6d4c2e" stroke-width="4"/><ellipse cy="-22" rx="66" ry="13" fill="#5b3f26"/><ellipse cy="-20" rx="54" ry="8" fill="#c9bba3"/></svg><blockquote>${T('letter')}<cite>${esc(p.name)}</cite></blockquote><p>${T('b_gone', N)}</p><button class="go" data-a="close">${T('k_ok')}</button>`, 'gone');
   } else { const nx = S.set.noexit; draw(); sheet(`<h1>${T(p.mood === 1 ? 'm_sick' : nx ? 'm_bad' : 'm_bag', N)}</h1>${pic(p, { tight: 1 })}<p>${T(p.mood === 1 ? 'b_sick' : nx ? 'b_bad' : 'b_bag', N)}</p>${small ? `<p><b>${T('babyagain', N)}</b></p>` : p.g < g0 ? `<p>${T('smaller', N)}</p>` : ''}<button class="go" data-a="close">${T('k_care')}</button>`, 'bad'); }
   save();
@@ -698,15 +840,57 @@ function zoo() {
   const c = S.zoo.length, gr = S.pets.length;
   m.innerHTML = `<div class="zh"><div class="wide"><h1>${T('tab_zoo')}</h1><p>${T(c ? c === 1 ? 'zoo_1' : 'zoo_n' : 'zoo_0', { x: c })}${gr ? ' ' + T(gr === 1 ? 'zoo_grow1' : 'zoo_grow', { x: gr }) : ''}</p><p><b>${T('total', { x: S.total })}</b></p><div class="acts">${c ? `<button class="mini" data-a="gate" data-v="zoo:0">${T('share_zoo')}</button>` : ''}<button class="mini" data-a="gate" data-v="inv:0">${T('invite')}</button></div></div></div>` + WORLDS.map((w, i) => {
     const mine = S.zoo.filter(p => SPECIES[p.sp].w === i), o = open(i), young = S.pets.filter(p => SPECIES[p.sp].w === i), miss = kinds(i).filter(k => ![...mine, ...young].some(p => p.sp === k));
-    return `<section class="band ${i === 7 ? 'dark' : ''}" style="background:linear-gradient(${w.sky},${mix(w.sky, w.far, .5)})"><svg class="hill" viewBox="0 0 800 200" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70L110 20L210 62L330 8L450 66L590 24L700 60L800 30V200H0Z" fill="${mix(w.far, w.sky, .45)}"/><path d="M0 104Q200 50 420 92T800 80V200H0Z" fill="${w.far}"/><path d="M0 150Q260 110 520 142T800 132V200H0Z" fill="${w.near}"/></svg><div class="wide"><div class="lh"><h2>${wN(i)}</h2>${o ? `<span>${mine.length ? new Set(mine.map(p => p.sp)).size : 0} / ${kinds(i).length}</span>` : `<span>${T('opens', { r: inR(w.at - S.total) })}</span>`}</div><div class="pen">${mine.map(p => `<button data-a="pet" data-v="${p.id}">${pic(p, { label: '' })}<span>${esc(p.name)}</span></button>`).join('')}${young.map(p => `<button class="yg" data-a="toPet" data-v="${p.id}">${pic(p, { label: '' })}<span>${esc(p.name)}<small>${T(AGE[stage(p)])}</small></span></button>`).join('')}${miss.map(k => `<div class="miss">${drawPet(k, 0, 3, 0, { label: '' })}<span>${spN(k)}</span></div>`).join('')}</div></div></section>`;
+    return `<section class="band ${i === 7 ? 'dark' : ''}" >${scene(i, 'bn' + i, 0, '0 40 800 460', 'xMidYMid slice').replace('<svg', '<svg class="hill"')}<div class="wide"><div class="lh"><h2>${wN(i)}</h2>${o ? `<span>${mine.length ? new Set(mine.map(p => p.sp)).size : 0} / ${kinds(i).length}</span>` : `<span>${T('opens', { r: inR(w.at - S.total) })}</span>`}</div><div class="pen">${mine.map(p => `<button data-a="pet" data-v="${p.id}">${pic(p, { label: '' })}<span>${esc(p.name)}</span></button>`).join('')}${young.map(p => `<button class="yg" data-a="toPet" data-v="${p.id}">${pic(p, { label: '' })}<span>${esc(p.name)}<small>${T(AGE[stage(p)])}</small></span></button>`).join('')}${miss.map(k => `<div class="miss ${o ? '' : 'shut'}">${o ? drawPet(k, 0, 3, 0, { label: '' }) : shade(k)}<span>${spN(k)}</span></div>`).join('')}</div></div></section>`;
   }).join('');
 }
 function diary() {
   const now = new Date(), mon = new Date(now.getFullYear(), now.getMonth(), now.getDate() - (now.getDay() + 6) % 7), ok = S.log.filter(l => l.ok);
-  const days = T('days').split(',').map((n, i) => { const k = day(new Date(mon.getFullYear(), mon.getMonth(), mon.getDate() + i)); return `<div class="${k === day(now) ? 'now' : ''}">${ok.filter(l => day(l.t) === k).slice(-4).map(l => drawPet(l.sp, l.va, 3, 0, { label: l.name })).join('')}${n}</div>`; }).join('');
-  const ev = [...S.zoo.map(p => ({ t: p.grown, h: `<div class="row">${pic(p, { label: '' })}<div><b>${T('m_adult', { n: esc(p.name) })}</b><small>${dt(p.grown)}, ${af(p.rounds)}</small></div></div>` })), ...S.gone.map(p => ({ t: p.t, h: `<div class="row">${drawPet(p.sp, p.va, 1, 0, { sil: 1, label: '' })}<div><b>${T('m_gone', { n: esc(p.name) })}</b><small>${dt(p.t)}</small></div></div>` }))].sort((a, b) => b.t - a.t);
+  const days = T('days').split(',').map((n, i) => { const k = day(new Date(mon.getFullYear(), mon.getMonth(), mon.getDate() + i)); return `<div class="${k === day(now) ? 'now' : ''}">${ok.filter(l => day(l.t) === k).slice(-4).map(l => drawPet(l.sp, l.va, 3, 0, { label: l.name, look: l.look })).join('')}${n}</div>`; }).join('');
+  const ev = [...S.zoo.map(p => ({ t: p.grown, h: `<div class="row">${pic(p, { label: '' })}<div><b>${T('m_adult', { n: esc(p.name) })}</b><small>${dt(p.grown)}, ${af(p.rounds)}</small></div></div>` })), ...S.gone.map(p => ({ t: p.t, h: `<div class="row">${drawPet(p.sp, p.va, 1, 0, { sil: 1, label: '', look: p.look })}<div><b>${T('m_gone', { n: esc(p.name) })}</b><small>${dt(p.t)}</small></div></div>` }))].sort((a, b) => b.t - a.t);
   m.innerHTML = `<div class="diary"><div class="col"><h1>${T('week')}</h1><div class="week">${days}</div><h2>${T('happened')}</h2>${ev.map(e => e.h).join('') || `<p>${T('happened_0')}</p>`}</div></div>`;
 }
+/* Aussehen von Haustieren */
+let ed = null;
+function editor() {
+  const L = LOOKS[ed.sp], l = ed.look, P = L.bird ? FEATHER : FUR, two = L.bird || l.p !== 'solid', y = $('.ed')?.scrollTop || 0;
+  const sw = (key, list, hex) => `<div class="sw">${list.map(k => `<button data-a="ed" data-v="${key}:${k}" aria-pressed="${l[key] === k}" aria-label="${T('co_' + k)}" title="${T('co_' + k)}" style="--c:${hex(k)}"></button>`).join('')}</div>`;
+  const box = `<h2>${T('lk_t')}</h2><div class="edp">${drawPet(ed.sp, 0, 3, 0, { look: l, label: '' })}${drawPet(ed.sp, 0, 0, 0, { look: l, label: '' })}</div><div class="ed"><p class="sm">${T('lk_d')}</p>
+  <h3>${T('lk_b')}</h3><div class="brs">${Object.keys(L.br).map(k => `<button data-a="ed" data-v="b:${k}" aria-pressed="${l.b === k}">${drawPet(ed.sp, 0, 3, 0, { look: breedLook(ed.sp, k), label: '' })}${T('br_' + k)}</button>`).join('')}</div>
+  <h3>${T('lk_c')}</h3>${sw('c', P, k => COL[k])}
+  ${L.bird ? '' : `<h3>${T('lk_p')}</h3><div class="chips">${L.pat.map(k => `<button data-a="ed" data-v="p:${k}" aria-pressed="${l.p === k}">${T('pa_' + k)}</button>`).join('')}</div>`}
+  ${two ? `<h3>${T(L.bird ? 'lk_f' : 'lk_c2')}</h3>${sw('c2', P, k => COL[k])}` : ''}
+  <h3>${T('lk_e')}</h3>${sw('e', Object.keys(EYE), k => EYE[k] || '#241d22')}</div>
+  <button class="go" data-a="edOk">${T(ed.id ? 'lk_ok' : 'next')}</button><button class="ghost" data-a="edNo">${T('back')}</button>`;
+  sheet(box, 'eds'); $('.ed').scrollTop = y;
+}
+/* Streicheln, Füttern, Spielen: nur zum Spaß, ohne Einfluss auf das Wachstum */
+const FOOD = { fisch: ['katze', 'pinguin', 'robbe', 'delfin', 'eisbaer', 'axolotl'], knochen: ['hund'], karotte: ['kaninchen', 'esel', 'pony', 'wolpertinger', 'einhorn'], koerner: ['wellensittich', 'huhn', 'papagei', 'phoenix'], nuss: ['eichhorn'], beere: ['igel', 'fuchs', 'reh', 'eule'], banane: ['orang', 'elefant'], fleisch: ['loewe', 'tiger', 'schneeleopard', 'drache', 'greif'] };
+const FI = { fisch: '<path d="M8 32C18 16 38 16 48 30L60 20V44L48 34C38 48 18 48 8 32Z" fill="#6fa3c4"/><circle cx="19" cy="29" r="3" fill="#1d2b38"/>', knochen: '<path d="M18 26a8 8 0 1 1 6-6L46 40a8 8 0 1 1-2 8 8 8 0 1 1-4-4L20 24Z" fill="#f4ead6" stroke="#cbb999" stroke-width="2"/>', karotte: '<path d="M24 24C34 18 44 28 38 38L12 56Z" fill="#ec8a35"/><path d="M34 26L52 8M38 28L58 20M32 24L38 6" stroke="#5a9a4c" stroke-width="5" stroke-linecap="round"/>', koerner: '<g fill="#d9a441"><ellipse cx="22" cy="38" rx="7" ry="10"/><ellipse cx="38" cy="42" rx="7" ry="10"/><ellipse cx="32" cy="24" rx="7" ry="10"/><ellipse cx="48" cy="28" rx="6" ry="9"/></g>', nuss: '<path d="M16 28H48C50 46 40 56 32 60C24 56 14 46 16 28Z" fill="#c78a4c"/><path d="M12 28C14 12 50 12 52 28Z" fill="#7d5232"/><path d="M32 16V6" stroke="#7d5232" stroke-width="5"/>', beere: '<g fill="#b8344f"><circle cx="22" cy="40" r="10"/><circle cx="42" cy="40" r="10"/><circle cx="32" cy="26" r="10"/></g><path d="M32 18Q36 6 50 8Q44 18 32 18Z" fill="#5a9a4c"/>', banane: '<path d="M14 14C14 44 34 56 56 48C58 46 58 42 54 42C38 44 24 32 22 12Z" fill="#f2cd4c" stroke="#b98f2c" stroke-width="2"/>', fleisch: '<path d="M14 24C20 8 50 12 54 30C58 50 30 56 18 46C8 40 10 32 14 24Z" fill="#b8473f"/><circle cx="36" cy="30" r="8" fill="#f4e4d4"/>', blatt: '<path d="M10 54C6 24 28 8 56 10C58 38 42 58 10 54Z" fill="#6aa653"/><path d="M10 54L42 24" stroke="#3f7a38" stroke-width="4"/>', ball: '<circle cx="32" cy="32" r="22" fill="#d9573f"/><path d="M12 24Q32 38 52 24M14 42Q32 28 50 42" fill="none" stroke="#fbe9c4" stroke-width="5"/>', herz: '<path d="M32 54C8 38 8 14 22 14C28 14 32 20 32 24C32 20 36 14 42 14C56 14 56 38 32 54Z" fill="#e2637a"/>', hand: '<path d="M20 58C12 48 8 40 8 34a4 4 0 0 1 8-1l3 5V14a4 4 0 0 1 8 0v14-18a4 4 0 0 1 8 0v18-15a4 4 0 0 1 8 0v17-10a4 4 0 0 1 8 0v18c0 10-4 14-6 20Z" fill="#f0c3a0" stroke="#b98663" stroke-width="2"/>' };
+const fi = k => `<svg viewBox="0 0 64 64" aria-hidden="true">${FI[k]}</svg>`, food = sp => Object.keys(FOOD).find(k => FOOD[k].includes(sp)) || 'blatt';
+const petBox = (p, more = '') => `<div class="pz" data-pid="${p.id}"><div class="pp">${pic(p)}</div><div class="fx" aria-hidden="true"></div>${more}<div class="do">${[['pet', 'hand'], ['eat', food(p.sp)], ['play', 'ball']].map(([k, i]) => `<button data-a="act" data-v="${k}" aria-label="${T('do_' + k)}" title="${T('do_' + k)}">${fi(i)}</button>`).join('')}</div></div>`;
+const care = {}; let joyT = 0, strokeN = 0;
+const say = (p, k) => { const t = T(k, { n: p.name }), a = $('.stage .say'), b = $('.say2'), e = ov.innerHTML ? b : a; if (e) e.textContent = t; };
+const fly = (cls, inner, ms) => { const b = $(ov.innerHTML ? '#ov .fx' : '.fx'); if (!b) return; b.insertAdjacentHTML('beforeend', `<span class="${cls}">${inner}</span>`); const e = b.lastElementChild; setTimeout(() => e.remove(), ms); return e; };
+function joy(p, cls) {
+  const b = $((ov.innerHTML ? '#ov ' : '') + '.pz .pp'); if (!b) return; clearTimeout(joyT);
+  if (!p.mood && !b.dataset.joy) { b.innerHTML = pic(p, { joy: 1 }); b.dataset.joy = 1; }
+  if (cls) { b.classList.remove('hop', 'nod'); void b.offsetWidth; b.classList.add(cls); }
+  joyT = setTimeout(() => { if (b.isConnected) { b.innerHTML = pic(p); delete b.dataset.joy; b.classList.remove('hop', 'nod'); } }, 1700);
+}
+const heart = x => { const e = fly('ht', fi('herz'), 1500); if (e) e.style.left = (x ?? 35 + Math.random() * 30) + '%'; };
+/* Nach drei Portionen satt, nach fünf Spielen müde. Beides vergeht nach 20 Minuten. */
+const often = (p, k, max) => { const c = care[p.id + k] = (care[p.id + k] || []).filter(t => Date.now() - t < 20 * 60000); if (c.length >= max) return true; c.push(Date.now()); return false; };
+function act(k, box) {
+  const p = find(box.closest('.pz').dataset.pid); if (!p) return;
+  if (k === 'pet') { joy(p); heart(); setTimeout(heart, 220); return say(p, p.mood ? 'x_rest' : 'x_pet'); }
+  if (k === 'eat') { if (often(p, 'eat', 3)) return say(p, 'x_full'); fly('fd', fi(food(p.sp)), 1300); setTimeout(() => joy(p, 'nod'), 650); return say(p, 'x_eat'); }
+  if (p.mood) return say(p, 'x_rest'); if (often(p, 'play', 5)) return say(p, 'x_tired');
+  fly('bl', fi('ball'), 1700); joy(p, 'hop'); say(p, 'x_play');
+}
+let lastS = null;
+document.addEventListener('pointermove', e => { const b = e.target.closest?.('.pp'); if (!b || (e.pointerType === 'mouse' && !e.buttons)) { lastS = null; return; } if (lastS) strokeN += Math.hypot(e.clientX - lastS[0], e.clientY - lastS[1]); lastS = [e.clientX, e.clientY]; if (strokeN > 70) { strokeN = 0; const p = find(b.closest('.pz').dataset.pid), q = b.getBoundingClientRect(); if (p) { joy(p); heart(Math.max(5, Math.min(90, (e.clientX - q.left) / q.width * 100))); say(p, p.mood ? 'x_rest' : 'x_pet'); } } });
+document.addEventListener('pointerup', () => lastS = null);
+document.addEventListener('click', e => { const b = e.target.closest('.pp'); if (b) act('pet', b); });
 function trophies() {
   const K = Object.keys(AWARDS), n = K.filter(k => S.aw[k]).length;
   m.innerHTML = `<div class="diary"><div class="wide aws"><h1>${T('tab_aw')}</h1><p>${T('aw_n', { x: n, y: K.length })}</p><div class="agrid">${K.map(k => { const has = !!S.aw[k], g = goal(k), x = at(k), t = has ? 'button' : 'div'; return `<${t} class="aw ${has ? '' : 'no'}" ${has ? `data-a="award" data-v="${k}"` : ''}>${icon(k)}<b>${T('a_' + k)}</b><span>${T('d_' + k)}</span><small><i><u style="width:${x / g * 100}%"></u></i>${has ? T('aw_has') : T('aw_of', { x, y: g })}</small></${t}>`; }).join('')}</div><div class="acts"><button class="mini" data-a="gate" data-v="inv:0">${T('invite')}</button></div></div></div>`;
@@ -718,13 +902,13 @@ function dress(id) {
   const p = find(id), K = Object.keys(AWARDS).filter(k => S.aw[k]);
   sheet(`<h2>${T('dress_t', { n: esc(p.name) })}</h2>${pic(p)}${K.length ? `<div class="dg">${K.map(k => `<button data-a="wear" data-v="${p.id}:${k}" aria-pressed="${(p.wear || []).includes(k)}">${icon(k)}${T('a_' + k)}</button>`).join('')}</div>` : `<p>${T('dress_0')}</p>`}<button class="go" data-a="close">${T('done')}</button>`, 'dr');
 }
-function askAge() { m.innerHTML = `<div class="col age"><div class="card"><h1>${T('age_q')}</h1><div class="trio">${['katze', 'fuchs', 'drache'].map(k => drawPet(k, 0, 0, 0, { label: '', tight: 1 })).join('')}</div><button class="go" data-a="age" data-v="kid">${T('age_kid')}</button><button class="go" data-a="age" data-v="own">${T('age_own')}</button><p>${T('age_d')}</p><p class="note">${T('age_p')}</p></div></div>`; }
+function askAge() { m.innerHTML = `<div class="col age"><div class="card"><h1>${T('age_q')}</h1><div class="trio">${['katze', 'hund', 'kaninchen'].map(k => drawPet(k, 0, 0, 0, { label: '', tight: 1 })).join('')}</div><button class="go" data-a="age" data-v="kid">${T('age_kid')}</button><button class="go" data-a="age" data-v="own">${T('age_own')}</button><p>${T('age_d')}</p><p class="note">${T('age_p')}</p></div></div>`; }
 let tryHere = false, page = 0;
 function install() { m.innerHTML = `<div class="col age"><div class="card"><img src="icon-180.png" alt="" width="96" height="96" style="border-radius:22px;margin:auto"><h1>${T('inst')}</h1><p>${T('inst_d')}</p><button class="ghost" data-a="tryHere">${T('inst_go')}</button></div></div>`; }
 const awake = () => { try { navigator.wakeLock?.request('screen').catch(() => {}); } catch {} };
 function tutorial() {
   const d = (k, s, md = 0, o = {}) => drawPet(k, 0, s, md, { label: '', ...o });
-  const P = [d('katze', 0) + d('katze', 1) + d('katze', 3), d('fuchs', 1, 0, { calm: 1, tight: 1 }), d('hund', 1, 1) + d('hund', 0, 2), d('loewe', 3, 0, { wear: ['krone'] }) + d('drache', 3, 0, { wear: ['medaille'] }) + d('kaninchen', 3, 0, { wear: ['schal'] })], n = P.length, last = page === n - 1;
+  const P = [d('katze', 0) + d('katze', 1) + d('katze', 3), d('kaninchen', 1, 0, { calm: 1, tight: 1 }), d('hund', 1, 1) + d('hund', 0, 2), d('katze', 3, 0, { wear: ['krone'] }) + d('hund', 3, 0, { wear: ['medaille'] }) + shade('drache')], n = P.length, last = page === n - 1;
   m.innerHTML = `<div class="col age tut"><div class="card"><div class="tp ${page === 1 ? 'nt' : ''} n${page}">${P[page]}</div><h1>${T('tu' + (page + 1))}</h1><p>${T('tu' + (page + 1) + '_d')}</p><div class="pg" role="img" aria-label="${T('tu_of', { x: page + 1, y: n })}">${P.map((_, i) => `<i class="${i === page ? 'on' : ''}"></i>`).join('')}</div><button class="go" data-a="${last ? 'tutEnd' : 'tut'}" data-v="1">${T(last ? 'tu_go' : 'next')}</button><div class="tb">${page ? `<button class="ghost" data-a="tut" data-v="-1">${T('back')}</button>` : '<span></span>'}${last ? '' : `<button class="ghost" data-a="tutEnd">${T('tu_skip')}</button>`}</div></div></div>`;
 }
 /* Einstellungen und Elternbereich */
@@ -752,7 +936,7 @@ const saveZoo = async () => {
 function readZoo(txt) {
   const d = JSON.parse(txt); if (d.app !== 'Carlo' || d.art !== 'browser' || !d.zoo) throw 0;
   const z = d.zoo, n = (x, lo, hi) => { if (!Number.isFinite(x) || x < lo || x > hi) throw 0; return Math.floor(x); }, tm = x => n(x, 0, 4e12), nm = x => { const t = String(x).trim().slice(0, 20); if (!t) throw 0; return t; };
-  const an = p => { if (!Object.hasOwn(SPECIES, p.sp)) throw 0; return { sp: p.sp, va: n(p.va, 0, SPECIES[p.sp].v.length - 1), name: nm(p.name) }; };
+  const an = p => { if (!Object.hasOwn(SPECIES, p.sp)) throw 0; const a = { sp: p.sp, va: n(p.va, 0, SPECIES[p.sp].v.length - 1), name: nm(p.name) }; if (p.look) { const { b, c, p: pt, c2, e } = p.look, l = { b, c, p: pt, c2, e }; if (!okLook(p.sp, l)) throw 0; a.look = l; } return a; };
   const seen = new Set(), pet = p => { const id = n(p.id, 0, 9e15); if (seen.has(id)) throw 0; seen.add(id); const o = { id, ...an(p), g: n(p.g, 0, 99), mood: n(p.mood, 0, 2), rounds: n(p.rounds || 0, 0, 1e6), born: tm(p.born || 0), wear: (Array.isArray(p.wear) ? p.wear : []).filter(k => Object.hasOwn(WEAR, k)) }; if (p.hurt !== undefined) o.hurt = !!p.hurt; return o; };
   const zo = z.zoo.map(p => ({ ...pet(p), mood: 0, grown: tm(p.grown) })), pets = z.pets.slice(0, SLOTS).map(pet), aw = {};
   for (const k of Object.keys(AWARDS)) if (z.aw && z.aw[k]) aw[k] = tm(z.aw[k]);
@@ -760,7 +944,7 @@ function readZoo(txt) {
 }
 let loaded = null;
 const loadZoo = async f => { try { if (f.size > 2e7) throw 0; loaded = readZoo(await f.text()); sheet(`<h2>${T('bk_q')}</h2><p>${T('bk_q_d', { x: loaded.zoo.length })}</p><button class="go" data-a="bkOk">${T('bk_ok')}</button><button class="ghost" data-a="bkNo">${T('cancel')}</button>`); } catch { loaded = null; const e = $('#bkm'); if (e) e.textContent = T('bk_bad'); } };
-function card(id) { const p = S.zoo.find(x => x.id === +id); sheet(`<h1>${esc(p.name)}</h1>${pic(p)}<p><b>${spN(p.sp)}, ${vaN(p.sp, p.va)}</b><br>${T('since', { d: dt(p.grown), r: af(p.rounds) })}</p><button class="go" data-a="gate" data-v="pet:${p.id}">${T('share')}</button><button class="ghost" data-a="dress" data-v="${p.id}">${T('dress')}</button><button class="ghost" data-a="ask" data-v="${p.id}">${T('name_edit')}</button><button class="ghost" data-a="close">${T('back')}</button>`); }
+function card(id) { const p = S.zoo.find(x => x.id === +id); sheet(`<h1>${esc(p.name)}</h1>${petBox(p)}<p class="say2" role="status"></p><p><b>${p.look ? T('br_' + p.look.b) + ', ' + T('co_' + p.look.c) : spN(p.sp) + ', ' + vaN(p.sp, p.va)}</b><br>${T('since', { d: dt(p.grown), r: af(p.rounds) })}</p><button class="go" data-a="gate" data-v="pet:${p.id}">${T('share')}</button><div class="acts">${LOOKS[p.sp] ? `<button class="mini" data-a="look" data-v="${p.id}">${T('lk')}</button>` : ''}<button class="mini" data-a="dress" data-v="${p.id}">${T('dress')}</button></div><button class="ghost" data-a="ask" data-v="${p.id}">${T('name_edit')}</button><button class="ghost" data-a="close">${T('back')}</button>`); }
 /* Bilder zum Teilen: Karte 4:5 und Story 9:16 */
 const WEB = typeof PWA !== 'undefined', STORE = WEB ? location.origin + location.pathname : '';   // Link zum App Store, sobald die App erschienen ist
 const bare = h => h.replace(/^<svg[^>]*>/, '').replace(/<\/svg>$/, '');
@@ -771,11 +955,11 @@ function content(k, id) {
   if (k === 'aw') { const p = model(id) || { ...sp('katze'), wear: [id] }; return { w: SPECIES[p.sp].w, a: one(p), t: T('s_aw', { a: T('a_' + id) }), d: T('s_aw_d') }; }
   if (k === 'world') return { w: +id, a: herd(kinds(+id).slice(0, 4).map(sp)), t: T('s_world', { w: wN(+id) }), d: T('s_world_d', { x: WORLDS[id].at }) };
   if (k === 'zoo') { const a = S.zoo.slice(-5), c = S.zoo.length; return { w: SPECIES[a[a.length - 1].sp].w, a: herd(a), t: T('s_zoo'), d: T(c === 1 ? 's_zoo_d1' : 's_zoo_d', { x: c, r: rd(S.total) }) }; }
-  const own = [...S.pets, ...S.zoo].filter(p => !p.mood).slice(0, 2).map(p => ({ ...p, g: 99 })); return { w: 0, a: herd([...own, ...['katze', 'loewe', 'drache'].filter(q => !own.some(p => p.sp === q)).map(sp)].slice(0, 4)), t: T('s_inv'), d: T('s_inv_d') };
+  const own = [...S.pets, ...S.zoo].filter(p => !p.mood).slice(0, 2).map(p => ({ ...p, g: 99 })); return { w: 0, a: herd([...own, ...['katze', 'hund', 'kaninchen'].filter(q => !own.some(p => p.sp === q)).map(sp)].slice(0, 4)), t: T('s_inv'), d: T('s_inv_d') };
 }
 function shareSvg(c, story) {
-  const w = WORLDS[c.w], H = story ? 1067 : 750, X = story ? 0 : 24, B = story ? 1067 : 564, y = story ? 742 : 520, fs = (t, z) => Math.min(z, 1050 / t.length).toFixed(1), ty = story ? 838 : 630;
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 ${H}" width="${story ? 1080 : 1200}" height="${story ? 1920 : 1500}"><defs><linearGradient id="pg" x2="0" y2="1"><stop stop-color="${w.sky}"/><stop offset="1" stop-color="${mix(w.sky, w.far, .6)}"/></linearGradient></defs><rect width="600" height="${H}" fill="#ffffff"/><clipPath id="cc"><rect x="${X}" y="${X}" width="${600 - 2 * X}" height="${B - X}"/></clipPath><g clip-path="url(#cc)"><rect width="600" height="${H}" fill="url(#pg)"/><g transform="translate(0 ${y - 520})"><circle cx="452" cy="${story ? 40 : 118}" r="40" fill="#fff3d3" opacity=".9"/><path d="M0 330L90 270L170 312L280 226L390 316L500 252L600 320V900H0Z" fill="${mix(w.far, w.sky, .45)}"/><path d="M0 400Q160 340 330 384T600 372V900H0Z" fill="${w.far}"/><path d="M0 470Q200 424 400 460T600 452V900H0Z" fill="${w.near}"/></g>${c.a.map(o => `<g transform="translate(${o.x} ${y + (o.y || 0)}) scale(${o.s * (story && c.a.length === 1 ? 1.25 : 1)})">${bare(pic(o.p, { label: '' }))}</g>`).join('')}</g>${story ? '<rect x="44" y="782" width="512" height="152" rx="22" fill="#ffffff"/>' : ''}<g font-family="Newsreader,Georgia,serif" fill="#14342b" text-anchor="middle"><text x="300" y="${ty}" font-size="${fs(c.t, story ? 38 : 44)}" font-weight="600">${esc(c.t)}</text><text x="300" y="${ty + (story ? 38 : 44)}" font-size="${fs(c.d, story ? 21 : 24)}">${esc(c.d)}</text><text x="300" y="${ty + (story ? 73 : 88)}" font-size="18" fill="#5c6f67">${T('c_3')}</text></g></svg>`;
+  const H = story ? 1067 : 750, X = story ? 0 : 24, B = story ? 1067 : 564, y = story ? 742 : 520, fs = (t, z) => Math.min(z, 1050 / t.length).toFixed(1), ty = story ? 838 : 630;
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 ${H}" width="${story ? 1080 : 1200}" height="${story ? 1920 : 1500}"><rect width="600" height="${H}" fill="#ffffff"/><clipPath id="cc"><rect x="${X}" y="${X}" width="${600 - 2 * X}" height="${B - X}"/></clipPath><g clip-path="url(#cc)"><g transform="translate(-100 ${y - 404})">${sceneIn(c.w, 'shs')}</g>${c.a.map(o => `<g transform="translate(${o.x} ${y + (o.y || 0)}) scale(${o.s * (story && c.a.length === 1 ? 1.25 : 1)})">${bare(pic(o.p, { label: '' }))}</g>`).join('')}</g>${story ? '<rect x="44" y="782" width="512" height="152" rx="22" fill="#ffffff"/>' : ''}<g font-family="Newsreader,Georgia,serif" fill="#14342b" text-anchor="middle"><text x="300" y="${ty}" font-size="${fs(c.t, story ? 38 : 44)}" font-weight="600">${esc(c.t)}</text><text x="300" y="${ty + (story ? 38 : 44)}" font-size="${fs(c.d, story ? 21 : 24)}">${esc(c.d)}</text><text x="300" y="${ty + (story ? 73 : 88)}" font-size="18" fill="#5c6f67">${T('c_3')}</text></g></svg>`;
 }
 let dl = WEB ? { save: async ({ filename, data }) => { const f = new File([data], filename, { type: data.type }); if (navigator.canShare?.({ files: [f] })) { try { await navigator.share({ files: [f] }); } catch (e) { if (e.name !== 'AbortError') throw e; } return; } const a = document.createElement('a'); a.href = URL.createObjectURL(data); a.download = filename; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 60000); } } : null, shot = null, sh = {}; window.claude?.use?.('downloads')?.then?.(d => { dl = d; for (const q of ['#dlb', '#bks']) { const e = $(q); if (e && d) e.hidden = false; } }).catch?.(() => {});
 function share(k, id, story) {
@@ -785,10 +969,10 @@ function share(k, id, story) {
 }
 const go = f => { const [a, b] = f.split(':'); a === 'parents' ? parents() : share(a, b, false); };
 let naming = {};
-function askName(o) { naming = o; const p = o.id ? [...S.pets, ...S.zoo].find(x => x.id === o.id) : null; sheet(`<h2>${T('name_title')}</h2>${p ? pic(p, { tight: 1 }) : drawPet(o.sp, o.va, 0, 0, { tight: 1 })}<input type="text" id="nm" maxlength="20" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="done" aria-label="${T('name_label')}"><button class="ghost" data-a="idea">${T('name_idea')}</button><button class="go" data-a="nameOk">${T(p ? 'name_save' : 'name_take')}</button><button class="ghost" data-a="close">${T('back')}</button>`); const e = $('#nm'); e.value = p ? p.name : pickName(); e.focus({ preventScroll: true }); e.select(); }
+function askName(o) { naming = o; const p = o.id ? [...S.pets, ...S.zoo].find(x => x.id === o.id) : null; sheet(`<h2>${T('name_title')}</h2>${p ? pic(p, { tight: 1 }) : drawPet(o.sp, o.va, 0, 0, { tight: 1, look: o.look })}<input type="text" id="nm" maxlength="20" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="done" aria-label="${T('name_label')}"><button class="ghost" data-a="idea">${T('name_idea')}</button><button class="go" data-a="nameOk">${T(p ? 'name_save' : 'name_take')}</button><button class="ghost" data-a="close">${T('back')}</button>`); const e = $('#nm'); e.value = p ? p.name : pickName(); e.focus({ preventScroll: true }); e.select(); }
 function help() {
   const c = S.pets[S.cur]?.sp || 'katze', d = (k, s, m = 0, o = {}) => drawPet(k, 0, s, m, { label: '', tight: 1, ...o });
-  const it = [['h1', 'h1_d', d(c, 3)], ['h2', 'h2_d', d(c, 0)], ['h3', 'h3_web', d(c, 0, 0, { calm: 1 }), 'nt'], ['h4', 'h4_d', d(c, 1)], ['h5', 'h5_d', d(c, 0, 2)], ['h6', 'h6_d', d('drache', 3)], ['h8', 'h8_d', d(c, 3, 0, { wear: ['krone', 'medaille'] })]];
+  const it = [['h1', 'h1_d', d(c, 3)], ['h2', 'h2_d', d(c, 0)], ['h3', 'h3_web', d(c, 0, 0, { calm: 1 }), 'nt'], ['h4', 'h4_d', d(c, 1)], ['h5', 'h5_d', d(c, 0, 2)], ['h6', 'h6_d', shade('drache')], ['h9', 'h9_d', drawPet('hund', 0, 3, 0, { label: '', tight: 1, joy: 1, look: breedLook('hund', 'golden') })], ['h8', 'h8_d', d(c, 3, 0, { wear: ['krone', 'medaille'] })]];
   sheet(`<h2>${T('h_title')}</h2><div class="hl">${it.map(([t, x, p, k]) => `<section><div class="hp ${k || ''}">${p}</div><div><h3>${T(t)}</h3><p>${T(x)}</p></div></section>`).join('')}<section class="hx"><div><h3>${T(S.age === 'own' ? 'settings' : 'parents')}</h3><p>${T(S.age === 'own' ? 'h7_own' : 'h7_d')}</p></div></section></div><button class="go" data-a="shut">${T('k_ok')}</button><button class="ghost" data-a="tutAgain">${T('tu_again')}</button>`);
   ov.firstChild.scrollTop = 0;
 }
@@ -798,11 +982,15 @@ const ACT = {
   view: v => { view = v; draw(); m.scrollTop = 0; }, cur: v => { S.cur = +v; draw(); }, len: v => { S.len = +v; draw(); }, subj: v => { S.subj = v; draw(); }, start, close: () => { inPar = false; close(); }, gate: v => S.age === 'own' ? go(v) : gate(v), gear: () => settings(), age: v => { S.age = v; draw(); m.scrollTop = 0; }, ageP: v => { S.age = v; draw(); parents(); },
   award, dress, wear: v => { const [id, k] = v.split(':'), p = find(id); p.wear = (p.wear || []).includes(k) ? p.wear.filter(x => x !== k) : worn(p, k); const y = ov.firstChild.scrollTop; draw(); dress(id); ov.firstChild.scrollTop = y; }, puton: v => { const [id, k] = v.split(':'), p = find(id); p.wear = worn(p, k); draw(); dress(id); },
   fmt: v => share(sh.k, sh.id, !!v), copy: () => { const b = ov.querySelector('[data-a=copy]'); navigator.clipboard?.writeText(sh.txt).then(() => b.textContent = T('copied')).catch(() => {}); }, saveImg: () => { if (dl && shot) dl.save({ filename: 'Carlo.png', data: shot }).catch(() => {}); },
-  adopt: v => askName({ sp: v, va: nextVar(v) }), rename: () => askName({ id: S.pets[S.cur].id }), ask: v => askName({ id: +v }),
+  adopt: v => { if (LOOKS[v]) { ed = { sp: v, look: varLook(v, nextVar(v)) }; editor(); } else askName({ sp: v, va: nextVar(v) }); },
+  look: v => { const p = find(v); ed = { id: p.id, sp: p.sp, look: { ...(p.look || varLook(p.sp, p.va)) }, card: !!ov.innerHTML }; editor(); },
+  ed: v => { const [k, x] = v.split(':'), l = ed.look; if (k === 'b') ed.look = breedLook(ed.sp, x); else { l[k] = x; if (k === 'p' && x !== 'solid' && (!l.c2 || l.c2 === l.c)) l.c2 = l.c === 'weiss' ? 'schwarz' : x === 'abz' ? 'weiss' : l.c === 'schwarz' ? 'weiss' : 'schoko'; } editor(); },
+  edOk: () => { if (ed.id) { const p = find(ed.id); p.look = ed.look; draw(); ed.card ? card(ed.id) : ACT.close(); } else askName({ sp: ed.sp, va: 0, look: ed.look }); }, edNo: () => ed.card ? card(ed.id) : ACT.close(),
+  act: (v, b) => act(v, b), rename: () => askName({ id: S.pets[S.cur].id }), ask: v => askName({ id: +v }),
   idea: () => { const e = $('#nm'); e.value = pickName(e.value); },
   nameOk: () => { const x = $('#nm').value.trim().replace(/\s+/g, ' ').slice(0, 20); if (!x) { $('#nm').focus(); return; }
     if (naming.id) { const p = [...S.pets, ...S.zoo].find(p => p.id === naming.id); p.name = x; close(); return; }
-    S.pets.push({ id: Date.now() + seq++, sp: naming.sp, va: naming.va, name: x, g: 0, mood: 0, rounds: 0, born: Date.now() }); S.cur = S.pets.length - 1; view = 'home'; close(); m.scrollTop = 0; },
+    S.pets.push({ id: Date.now() + seq++, sp: naming.sp, va: naming.va, look: naming.look, name: x, g: 0, mood: 0, rounds: 0, born: Date.now() }); S.cur = S.pets.length - 1; view = 'home'; close(); m.scrollTop = 0; },
   langP: v => { S.lang = v; draw(); inPar ? parents() : settings(); }, toPet: v => { S.cur = S.pets.findIndex(p => p.id === +v); view = 'home'; draw(); m.scrollTop = 0; }, toZoo: () => { view = 'zoo'; close(); m.scrollTop = 0; }, pet: card,
   pause: () => { const r = S.round; r.used = true; r.pausedAt = Date.now(); draw(); }, stop: () => { const p = S.pets.find(x => x.id === S.round.id); sheet(`<h2>${T('stop_q')}</h2>${pic(p, { tight: 1 })}<p>${T(p.mood > 1 && !S.set.noexit ? 'stop_gone' : 'stop_sick', { n: esc(p.name) })}</p><button class="go" data-a="shut">${T('stop_go')}</button><button class="ghost" data-a="quit">${T('stop')}</button>`, 'bad'); },
   shut: () => { ov.innerHTML = ''; }, quit: () => { ov.innerHTML = ''; if (S.round) abort(); },
@@ -810,7 +998,7 @@ const ACT = {
   undo: () => { const p = JSON.parse(S.undo.pet), i = S.pets.findIndex(x => x.id === p.id); if (i >= 0) S.pets[i] = p; else { if (S.pets.length >= SLOTS) S.pets.pop(); S.pets.push(p); S.gone = S.gone.filter(x => x.id !== p.id); } for (let k = S.log.length - 1; k >= 0; k--) if (!S.log[k].ok) { S.log.splice(k, 1); break; } S.undo = null; draw(); parents(); },
   wipe: () => sheet(`<h2>${T('p_del_q')}</h2><button class="go" data-a="wipeOk">${T('p_del_ok')}</button><button class="ghost" data-a="close">${T('back')}</button>`), wipeOk: () => { S = Object.assign(fresh(), { age: S.age, lang: S.lang, tut: true }); view = 'home'; close(); }
 };
-document.addEventListener('click', e => { const b = e.target.closest('[data-a]'); if (b) ACT[b.dataset.a](b.dataset.v); });
+document.addEventListener('click', e => { const b = e.target.closest('[data-a]'); if (b) ACT[b.dataset.a](b.dataset.v, b); });
 document.addEventListener('change', e => { if (e.target.id === 'bkf') { const f = e.target.files[0]; e.target.value = ''; if (f) loadZoo(f); return; } const k = e.target.dataset.set; if (k) { S.set[k] = e.target.checked; save(); } });
 document.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.id === 'ga') ACT.gateOk(); if (e.key === 'Enter' && e.target.id === 'nm') ACT.nameOk(); });
 window.claude?.hot?.snapshot?.(() => S);
